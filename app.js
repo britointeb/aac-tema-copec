@@ -19,7 +19,15 @@
   // O controle geral mantém seu escopo: blocos/tópicos; abertura e fechamento da página têm controles próprios.
   const blockTopicButtons = collapseButtons.filter(button => button.dataset.collapse !== 'section');
   const collapseAllButton = $('#collapse-all');
-  const collapsePanel = button => document.getElementById(button.getAttribute('aria-controls'));
+  const panels = new Map(collapseButtons.map(button => [button, document.getElementById(button.getAttribute('aria-controls'))]));
+  const collapsePanel = button => panels.get(button);
+  const referenceSection = $('#referencias');
+  const referenceDetails = referenceSection.querySelector('details');
+
+  function hashTarget(hash) {
+    try { return document.getElementById(decodeURIComponent(hash.slice(1))); }
+    catch { return null; }
+  }
 
   function setExpanded(button, expanded) {
     const panel = collapsePanel(button);
@@ -45,6 +53,7 @@
 
   function revealDestination(target) {
     if (!target) return;
+    if (referenceSection.contains(target)) referenceDetails.open = true;
     collapseButtons.forEach(button => {
       const panel = collapsePanel(button);
       const topic = button.dataset.collapse === 'topic' && button.closest('.chapter') === target;
@@ -78,12 +87,10 @@
   // Menu, índices e links internos reabrem o destino antes do salto da âncora.
   document.addEventListener('click', event => {
     const link = event.target.closest('a[href^="#"]');
-    if (link?.hash) revealDestination(document.getElementById(decodeURIComponent(link.hash.slice(1))));
+    if (link?.hash) revealDestination(hashTarget(link.hash));
   }, true);
   function revealHash() {
-    let identifier;
-    try { identifier = decodeURIComponent(location.hash.slice(1)); } catch { return; }
-    const target = document.getElementById(identifier);
+    const target = hashTarget(location.hash);
     if (!target) return;
     revealDestination(target);
     requestAnimationFrame(() => {
@@ -95,44 +102,26 @@
   requestAnimationFrame(revealHash);
 
   // A impressão exibe todo o conteúdo e restaura a leitura ao fechar a prévia.
-  let collapseBeforePrint = [];
+  let printSnapshot = null;
   window.addEventListener('beforeprint', () => {
-    collapseBeforePrint = collapseButtons.map(button => [button, button.getAttribute('aria-expanded') === 'true']);
+    if (printSnapshot) return;
+    printSnapshot = {
+      panels: collapseButtons.map(button => [button, button.getAttribute('aria-expanded') === 'true']),
+      details: $$('details').map(item => [item, item.open])
+    };
+    printSnapshot.details.forEach(([item]) => { item.open = true; });
     collapseButtons.forEach(button => setExpanded(button, true));
     syncCollapseAll();
   });
   window.addEventListener('afterprint', () => {
-    collapseBeforePrint.forEach(([button, expanded]) => setExpanded(button, expanded));
+    if (!printSnapshot) return;
+    printSnapshot.panels.forEach(([button, expanded]) => setExpanded(button, expanded));
+    printSnapshot.details.forEach(([item, open]) => { item.open = open; });
+    printSnapshot = null;
     syncCollapseAll();
     queueScroll();
   });
   // Os painéis permanecem no HTML, com seleção por mouse, toque e teclado.
-  function setupTabs(attribute) {
-    const tabs = $$(`[${attribute}]`);
-    const select = (tab, focus = false) => {
-      tabs.forEach(item => {
-        const selected = item === tab;
-        item.setAttribute('aria-selected', String(selected));
-        item.tabIndex = selected ? 0 : -1;
-        const panel = document.getElementById(item.getAttribute('aria-controls'));
-        panel.hidden = !selected;
-        if (selected) enter(panel);
-      });
-      if (focus) tab.focus();
-      announce(tab.textContent.trim());
-    };
-    tabs.forEach((tab, index) => {
-      tab.addEventListener('click', () => select(tab));
-      tab.addEventListener('keydown', event => {
-        let next;
-        if (event.key === 'ArrowRight' || event.key === 'ArrowDown') next = (index + 1) % tabs.length;
-        if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') next = (index + tabs.length - 1) % tabs.length;
-        if (event.key === 'Home') next = 0;
-        if (event.key === 'End') next = tabs.length - 1;
-        if (next !== undefined) { event.preventDefault(); select(tabs[next], true); }
-      });
-    });
-  }
   $$('[data-tab-group]').forEach(group => {
     const tabs = [...group.querySelectorAll('[role="tab"]')];
     function select(tab, focus = false) {
@@ -179,12 +168,6 @@
       printButton.textContent = 'Imprimir';
     }
   });
-  let detailsBeforePrint = [];
-  window.addEventListener('beforeprint', () => {
-    detailsBeforePrint = $$('details').map(item => [item, item.open]);
-    detailsBeforePrint.forEach(([item]) => item.open = true);
-  });
-  window.addEventListener('afterprint', () => detailsBeforePrint.forEach(([item, open]) => item.open = open));
   const motionButton = $('#motion-toggle');
   function syncMotion() {
     document.documentElement.classList.toggle('motion-paused', motionPaused);
@@ -253,12 +236,7 @@
     });
   });
 
-  // Abre a bibliografia antes de navegar a uma referência recolhida.
-  $$('a[href^="#ref-"]').forEach(link => link.addEventListener('click', () => {
-    $('#referencias details').open = true;
-  }));
-  if (location.hash.startsWith('#ref-')) $('#referencias details').open = true;
-
+  // Navegação lateral e foco no destino selecionado.
   const menu = $('#menu-button');
   const navToggle = $('#nav-toggle');
   const sidebar = $('#site-sidebar');
@@ -294,8 +272,9 @@
   menu.addEventListener('click', toggleMenu);
   navToggle.addEventListener('click', toggleMenu);
   backdrop.addEventListener('click', () => { closeMenu(); menu.focus(); });
-  $$('#main-nav a, .sidebar-brand').forEach(link => link.addEventListener('click', () => {
-    const destination = document.querySelector(link.hash);
+  const navLinks = $$('#main-nav a');
+  [...navLinks, $('.sidebar-brand')].forEach(link => link.addEventListener('click', () => {
+    const destination = hashTarget(link.hash);
     const moveFocus = compactNav.matches;
     closeMenu();
     if (moveFocus && destination) {
@@ -319,15 +298,19 @@
 
   const chapters = $$('.section');
   const scrollTargets = $$('.section, .copec-block-divider');
+  const progress = $('#page-progress');
+  const navBlocks = $$('.nav-block');
   let scrollQueued = false;
   function updateScroll() {
     const available = document.documentElement.scrollHeight - innerHeight;
-    $('#page-progress').style.width = `${available > 0 ? Math.min(100, Math.round(scrollY / available * 100)) : 0}%`;
+    progress.style.width = `${available > 0 ? Math.min(100, Math.round(scrollY / available * 100)) : 0}%`;
     let active = 'inicio';
     scrollTargets.forEach(section => { if (section.getClientRects().length && section.getBoundingClientRect().top < 180) active = section.id; });
+    // A última seção pode ser mais curta que a janela.
+    if (available > 0 && scrollY >= available - 1) active = referenceSection.id;
     const activeBlock = document.getElementById(active).dataset.block;
-    $$('.nav-block').forEach(group => group.classList.toggle('is-current', group.dataset.block === activeBlock));
-    $$('#main-nav a').forEach(link => {
+    navBlocks.forEach(group => group.classList.toggle('is-current', group.dataset.block === activeBlock));
+    navLinks.forEach(link => {
       const selected = link.hash === `#${active}`;
       link.classList.toggle('active', selected);
       if (selected) link.setAttribute('aria-current', 'location'); else link.removeAttribute('aria-current');
@@ -347,15 +330,17 @@
     id: section.id,
     number: section.dataset.number || String(index + 1),
     label: section.dataset.label,
-    title: section.querySelector('h1,h2').innerText.replace(/\s+/g, ' '),
+    title: section.querySelector('h1,h2,summary').textContent.replace(/\s+/g, ' '),
     text: normalize(section.textContent)
   }));
+  const results = $('#search-results');
+  const searchStatus = $('#search-status');
   let searchTrigger = null;
   function renderSearch() {
     const words = normalize(searchInput.value).trim().split(/\s+/).filter(Boolean);
     const found = searchSections.filter(section => words.every(word => section.text.includes(word)));
-    $('#search-results').replaceChildren();
-    $('#search-status').textContent = !words.length ? 'Escolha um tema ou digite um termo para filtrar.' : `${found.length} ${found.length === 1 ? 'assunto encontrado' : 'assuntos encontrados'}.`;
+    results.replaceChildren();
+    searchStatus.textContent = !words.length ? 'Escolha um tema ou digite um termo para filtrar.' : `${found.length} ${found.length === 1 ? 'assunto encontrado' : 'assuntos encontrados'}.`;
     found.forEach(section => {
       const result = document.createElement('button'); result.className = 'search-result';
       const number = document.createElement('span'); number.textContent = section.number;
@@ -366,14 +351,15 @@
       result.addEventListener('click', () => {
         const target = document.getElementById(section.id);
         revealDestination(target);
+        searchTrigger = null;
         search.close();
         location.hash = section.id;
         target.querySelectorAll('.reveal-ready').forEach(item => item.classList.add('has-entered'));
         target.scrollIntoView({ behavior: motionPaused ? 'auto' : 'smooth', block: 'start' });
-        const heading = target.querySelector('h1,h2'); heading.tabIndex = -1; heading.focus({ preventScroll: true });
+        const heading = target.querySelector('h1,h2,summary'); heading.tabIndex = -1; heading.focus({ preventScroll: true });
         target.classList.remove('section-highlight'); requestAnimationFrame(() => target.classList.add('section-highlight'));
       });
-      $('#search-results').append(result);
+      results.append(result);
     });
   }
   function openSearch() {
