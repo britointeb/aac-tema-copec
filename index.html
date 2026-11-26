@@ -5,83 +5,80 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#000000">
-  <meta name="description"
-    content="Proposta de criação da Comissão de Obtenção de Produtos Estratégicos Complexos. Diagnóstico, estrutura, pessoal e governança do ciclo completo.">
-  <title>COLOG · AAC — Criação da COPEC · V3</title>
+  <meta name="description" content="Proposta de criação da Comissão de Obtenções de Produtos Estratégicos Complexos. Diagnóstico, estrutura, pessoal e governança do ciclo completo.">
+  <title>Criação da COPEC · Apresentação V5</title>
   <link rel="icon" href="assets/colog.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
-  <script src="app.js" defer></script>
-</head>
+  <link rel="stylesheet" href="presentation.css"><script src="vendor/splide.min.js" defer></script><script src="app.js" defer></script></head>
 
 <body>
-  <svg id="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"
-    style="position:absolute;width:0;height:0;overflow:hidden">
-    <symbol id="arrow" viewbox="0 0 24 24">
+  <svg id="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="symbol-library">
+    <symbol id="arrow" viewBox="0 0 24 24">
       <path d="M4 12h15m-6-6 6 6-6 6"></path>
     </symbol>
-    <symbol id="layers" viewbox="0 0 24 24">
+    <symbol id="layers" viewBox="0 0 24 24">
       <path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"></path>
     </symbol>
-    <symbol id="tank" viewbox="0 0 48 32">
+    <symbol id="tank" viewBox="0 0 48 32">
       <path d="M7 18h31l5 6-4 5H8l-5-5 4-6Zm5-1 3-7h13l5 7M25 10V6h8v4M33 8h12M15 10h-4"></path>
       <rect x="9" y="21" width="28" height="5" rx="2.5"></rect>
       <path d="M16 22v3m7-3v3m7-3v3"></path>
     </symbol>
-    <symbol id="target" viewbox="0 0 24 24">
+    <symbol id="target" viewBox="0 0 24 24">
       <circle cx="12" cy="12" r="8"></circle>
       <circle cx="12" cy="12" r="3"></circle>
       <path d="M12 1v4m0 14v4M1 12h4m14 0h4"></path>
     </symbol>
-    <symbol id="document" viewbox="0 0 24 24">
+    <symbol id="document" viewBox="0 0 24 24">
       <path d="M6 3h8l4 4v14H6V3Zm8 0v5h4M9 12h6m-6 4h6"></path>
     </symbol>
-    <symbol id="nodes" viewbox="0 0 24 24">
+    <symbol id="nodes" viewBox="0 0 24 24">
       <rect x="9" y="2" width="6" height="5" rx="1"></rect>
       <rect x="2" y="17" width="6" height="5" rx="1"></rect>
       <rect x="16" y="17" width="6" height="5" rx="1"></rect>
       <path d="M12 7v5H5v5m7-5h7v5"></path>
     </symbol>
-    <symbol id="tool" viewbox="0 0 24 24">
+    <symbol id="tool" viewBox="0 0 24 24">
       <path d="m4 20 8-8a6 6 0 0 0 8-8l-4 4-3-3 4-4a6 6 0 0 0-8 8l-8 8 3 3Z"></path>
     </symbol>
-    <symbol id="exchange" viewbox="0 0 24 24">
+    <symbol id="exchange" viewBox="0 0 24 24">
       <path d="M3 7h17m-5-4 5 4-5 4M21 17H4m5-4-5 4 5 4"></path>
     </symbol>
-    <symbol id="chart" viewbox="0 0 24 24">
+    <symbol id="chart" viewBox="0 0 24 24">
       <path d="M3 3v18h18M7 16l4-5 4 2 5-8M16 5h4v4"></path>
     </symbol>
-    <symbol id="shield" viewbox="0 0 24 24">
+    <symbol id="shield" viewBox="0 0 24 24">
       <path d="m12 2 8 3v7c0 5-8 10-8 10S4 17 4 12V5l8-3Z"></path>
       <path d="m8 12 3 3 5-6"></path>
     </symbol>
-    <symbol id="search" viewbox="0 0 24 24">
+    <symbol id="search" viewBox="0 0 24 24">
       <circle cx="10" cy="10" r="6"></circle>
       <path d="m15 15 6 6"></path>
     </symbol>
-    <symbol id="plus" viewbox="0 0 24 24">
+    <symbol id="plus" viewBox="0 0 24 24">
       <path d="M12 4v16M4 12h16"></path>
     </symbol>
-    <symbol id="play" viewbox="0 0 24 24">
+    <symbol id="play" viewBox="0 0 24 24">
       <path d="m8 5 11 7-11 7V5Z"></path>
     </symbol>
-    <symbol id="cycle" viewbox="0 0 32 32">
+    <symbol id="cycle" viewBox="0 0 32 32">
       <path d="M26 13a10.5 10.5 0 0 0-18-4L4 13m0-7v7h7M6 19a10.5 10.5 0 0 0 18 4l4-4m0 7v-7h-7"></path>
     </symbol>
-    <symbol id="clock" viewbox="0 0 24 24">
+    <symbol id="clock" viewBox="0 0 24 24">
       <circle cx="12" cy="12" r="9"></circle>
       <path d="M12 6v6l4 2"></path>
     </symbol>
   </svg>
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
   <!-- MENU LATERAL — links para a introdução, os blocos, os tópicos e a conclusão. -->
-  <aside class="site-sidebar" id="site-sidebar" aria-label="Menu do site">
+  <div class="edge-zone" id="menu-edge"><button type="button" id="menu-button" aria-label="Abrir menu de tópicos" aria-controls="site-sidebar" aria-expanded="false" title="Menu de tópicos">☰</button></div><aside class="site-sidebar" id="site-sidebar" aria-label="Menu do site" inert="">
     <a class="sidebar-brand" href="#inicio" aria-label="COLOG AAC, página inicial">
       <img src="assets/colog.png" alt="Símbolo do Comando Logístico" width="208" height="243">
       <span>COLOG-AAC</span>
     </a>
     <nav aria-label="Navegação principal" id="main-nav">
       <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="true" aria-controls="site-sidebar">
-        <span>Exibir/Recolher</span>
+        <span>Fechar menu</span>
         <span class="nav-toggle-icon" aria-hidden="true">−</span>
       </button>
       <div id="nav-chapters">
@@ -109,15 +106,14 @@
           <a href="#identidade">
             <span>3.1</span>Identidade da COPEC</a>
           <a href="#estrutura">
-            <span>3.2</span>Estrutura e
-            núcleos</a>
+            <span>3.2</span>Estrutura funcional</a>
           <a href="#ciclo">
             <span>3.3</span>Guarda do processo</a>
           <a href="#transicao">
             <span>3.4</span>Marco
             de transferência</a>
           <a href="#pessoal">
-            <span>3.5</span>Efetivo de 21 militares</a>
+            <span>3.5</span>Efetivo previsto para 2027</a>
           <a href="#normas">
             <span>3.6</span>Formalização e instalações</a>
         </div>
@@ -129,96 +125,28 @@
             <span>4.2</span>Estado final
             desejado</a>
         </div>
-        <a class="nav-heading nav-conclusion" href="#conclusao">CONCLUSÃO</a>
         <a class="nav-heading" href="#referencias">SIGLAS/REFERÊNCIAS</a>
-      </div>
+      <a class="nav-heading nav-conclusion" href="#conclusao">CONCLUSÃO</a>
+        </div>
     </nav>
     <div class="sidebar-bottom">
-      <button class="motion-button" id="motion-toggle" aria-pressed="false">Pausar
-        animações</button>
+      <div class="menu-credit">Adquirindo o futuro!<br>Cel Brito · <a href="tel:+556120355569">(61) 2035-5569</a><br>26 de novembro de 2026 · V5</div>
+      <button type="button" id="print-button">Imprimir</button>
     </div>
   </aside>
   <button class="menu-backdrop" id="menu-backdrop" aria-label="Fechar menu" tabindex="-1" hidden></button>
   <!-- CABEÇALHO — controle geral dos blocos, impressão, busca e menu. -->
-  <header class="header">
-    <a class="mobile-identity" href="#inicio" aria-label="COLOG AAC, início">
-      <img src="assets/colog.png" alt="" width="208" height="243">
-      <span>COLOG-AAC</span>
-    </a>
-    <div class="header-tools">
-      <button class="print-button" id="print-button" type="button" aria-label="Imprimir apresentação">Imprimir</button>
-      <button class="copec-collapse-all" id="collapse-all" type="button" aria-expanded="true"
-        aria-controls="conteudo-bloco-1 conteudo-bloco-2 conteudo-bloco-3 conteudo-bloco-4"
-        aria-label="Recolher todos os blocos e tópicos" hidden>Recolher Blocos/Tópicos</button>
-      <button id="menu-button" class="menu-button" type="button" aria-expanded="false" aria-controls="site-sidebar"
-        aria-label="Exibir Menu Lateral" title="Exibir Menu Lateral">
-        <span class="menu-label">Exibir Menu Lateral</span>
-        <span class="menu-glyph" aria-hidden="true"><i></i><i></i></span>
-      </button>
-      <button class="icon-button" id="search-open" type="button" aria-label="Buscar um assunto">
-        <svg class="icon" aria-hidden="true">
-          <use href="#search"></use>
-        </svg>
-      </button>
-    </div>
-    <div class="page-progress" aria-hidden="true">
-      <span id="page-progress"></span>
-    </div>
-  </header>
-  <main id="conteudo">
-    <!--
-    MAPA DA PÁGINA — VERSÃO 3
-    Introdução: #inicio. Cada grupo contém o cabeçalho de bloco e seus tópicos.
-    Bloco 1 (#bloco-1): 1.1 #historico; 1.2 #limites.
-    Bloco 2 (#bloco-2): 2.1 #aac; 2.2 #capacitacao; 2.3 #referencia.
-    Bloco 3 (#bloco-3): 3.1 #identidade; 3.2 #estrutura; 3.3 #ciclo;
-      3.4 #transicao; 3.5 #pessoal; 3.6 #normas.
-    Bloco 4 (#bloco-4): 4.1 #impacto; 4.2 #estado-final.
-    Conclusão independente: #conclusao. Siglas/Referências: #referencias.
-    Os botões indicam o painel por aria-controls; app.js gerencia a expansão.
-    Sem JavaScript, todo o conteúdo continua visível e os botões ficam ocultos.
-  -->
-    <!-- INTRODUÇÃO — apresentação institucional e sequência INÍCIO → ANTES → DURANTE → DEPOIS. -->
-    <section id="inicio" class="hero section" data-label="Introdução" data-number="Introdução">
-      <div class="institutional-banner">
-        <div class="institutional-inner">
-          <img class="colog-emblem" src="assets/colog.png" alt="Brasão do Comando Logístico" width="208" height="243"
-            decoding="async">
-          <div class="institutional-copy">
-            <p class="command-title">COMANDO LOGÍSTICO</p>
-            <p class="advisory-title">ASSESSORIA DE AQUISIÇÕES COMPLEXAS - AAC</p>
-            <span class="banner-rule" aria-hidden="true"></span>
-            <p class="course-title">PROPOSTA DE CRIAÇÃO DA<br> COMISSÃO DE OBTENÇÃO DE PRODUTOS ESTRATÉGICOS
-              COMPLEXOS - COPEC</p>
-          </div>
-          <img class="aac-emblem" src="assets/aac.png"
-            alt="Símbolo da Assessoria de Aquisições Complexas — adquirindo o futuro" width="1254" height="1254"
-            decoding="async">
-        </div>
-      </div>
-      <div class="hero-main wrap copec-reading-section">
-        <div class="copec-section-header">
-          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>INTRODUÇÃO</p>
-          <button class="copec-collapse-toggle copec-section-toggle" type="button" data-collapse="section"
-            data-collapse-label="introdução" data-collapse-context="introdução" aria-expanded="true"
-            aria-controls="conteudo-introducao" aria-label="Recolher introdução" hidden>
-            <span class="collapse-label">Recolher introdução</span><span class="collapse-icon"
-              aria-hidden="true">−</span>
-          </button>
-        </div>
-        <div class="hero-copy">
-          <h1 class="copec-reading-title">Criação da COPEC<span>Comissão de Obtenção de Produtos Estratégicos
+  <main id="conteudo" class="splide" aria-label="Apresentação da proposta de criação da COPEC">
+    <div class="splide__track"><div class="splide__list"><section id="inicio" class="splide__slide page cover" data-topic="inicio" data-label="Introdução" data-number="Introdução" data-block="" aria-label="Introdução" tabindex="-1"><header class="bookend"><img src="assets/colog.png" alt="Brasão do COLOG" draggable="false"><div><strong>Comando Logístico</strong><span>Assessoria de Aquisições Complexas · AAC</span></div><img src="assets/aac.png" alt="Símbolo da AAC" draggable="false"></header><div class="cover-face"><div class="cover-copy"><p class="folio">Proposta institucional</p><h1 class="copec-reading-title">Criação da COPEC<span>Comissão de Obtenções de Produtos Estratégicos
               Complexos</span>
           </h1>
-        </div>
-        <div class="copec-section-content" id="conteudo-introducao" data-collapse-panel="section">
-          <p class="hero-description">A criação da atual Assessoria de Aquisições Complexas (AAC) foi um avanço
+        <p class="hero-description">A criação da atual Assessoria de Aquisições Complexas (AAC) foi um avanço
             doutrinário e administrativo na estrutura do Comando Logístico (COLOG), em face da necessidade crescente e
             premente de aperfeiçoamento dos processos de obtenção de prateleira dos Sistemas e Materiais de Emprego
             Militar
             (SMEM). Porém, o assessoramento técnico precisa evoluir para uma estrutura executiva permanente, diretamente
             ligada ao Comandante Logístico, capaz de gerir a complexidade crescente numa seleção e contratação.</p>
-          <figure class="copec-hero-visual copec-history" aria-labelledby="history-caption">
+          <a class="start-link" href="#evolucao">Iniciar apresentação <span aria-hidden="true">→</span></a></div><figure class="cover-art"><img src="assets/copec.png" alt="Símbolo proposto para a COPEC" draggable="false"></figure></div></section><section id="evolucao" class="splide__slide page content" data-topic="inicio" data-label="Evolução institucional" data-number="Introdução" data-block="" aria-label="Evolução institucional" tabindex="-1"><div class="continuation"><p class="folio">Introdução</p><h2>Evolução institucional</h2></div><figure class="copec-hero-visual copec-history" aria-labelledby="history-caption">
             <div class="copec-evolution">
               <span>
                 ANTES DE 2022
@@ -265,8 +193,7 @@
                   <li>COEx</li>
                   <li>C Mat</li>
                   <li>C M Av Ex</li>
-                  <li
-                    style="display: flex; justify-content: center; align-items: center; background-color: red; color: white; width: 100%; min-height: 40px; box-sizing: border-box;">
+                  <li class="history-notice">
                     AAC</li>
                 </ul>
                 <span class="history-arrow" aria-hidden="true">→</span>
@@ -297,50 +224,16 @@
               <span>Resultados</span>
             </a>
           </div>
-        </div>
-      </div>
-    </section>
-    <div class="copec-block-group" id="grupo-bloco-1">
-      <!-- BLOCO 1 — DIAGNÓSTICO: cabeçalho e índice dos tópicos. -->
-      <div class="copec-block-divider" id="bloco-1" data-block="1" role="region" aria-labelledby="bloco-1-titulo">
-        <div class="wrap">
-          <div class="copec-block-heading">
-            <span class="copec-block-number">BLOCO <strong>1</strong>
-            </span>
-            <div>
-              <h2 id="bloco-1-titulo">Diagnóstico</h2>
+        </section><section id="bloco-1" class="splide__slide page divider" data-topic="bloco-1" data-label="Diagnóstico" data-number="Bloco 1" data-block="1" aria-label="Diagnóstico" tabindex="-1"><div class="divider-photo" style="--photo:url(assets/lince.jpg)" aria-hidden="true"></div><div class="divider-copy"><div class="folio">Bloco 01 / 04</div><h2 id="bloco-1-titulo">Diagnóstico</h2>
               <p>O histórico das aquisições e os limites do modelo atual.</p>
-            </div>
-            <button class="copec-collapse-toggle copec-block-toggle" type="button" data-collapse="block"
-              aria-expanded="true" aria-controls="conteudo-bloco-1" hidden data-collapse-context="bloco 1 — Diagnóstico"
-              aria-label="Recolher bloco 1 — Diagnóstico">
-              <span class="collapse-label">Recolher bloco</span>
-              <span class="collapse-icon" aria-hidden="true">−</span>
-            </button>
-          </div>
-          <nav class="copec-block-topics" aria-label="Tópicos do Bloco 1">
+            <nav class="copec-block-topics" aria-label="Tópicos do Bloco 1">
             <a href="#historico">
               <span>1.1</span>Diagnóstico
               histórico</a>
             <a href="#limites">
               <span>1.2</span>Limites do modelo</a>
           </nav>
-        </div>
-      </div>
-      <!-- INÍCIO DO CONTEÚDO DO BLOCO 1: tópicos 1.1 a 1.2. -->
-      <div class="copec-block-content" id="conteudo-bloco-1" data-collapse-panel="block">
-        <!-- INÍCIO DO TÓPICO 1.1 — Diagnóstico histórico. Âncora: #historico. -->
-        <section id="historico" data-block="1" data-number="1.1" class="chapter section tinted"
-          data-label="Diagnóstico histórico">
-          <div class="wrap">
-            <button class="copec-collapse-toggle copec-topic-toggle" type="button" data-collapse="topic"
-              aria-expanded="true" aria-controls="conteudo-historico" hidden
-              data-collapse-context="tópico 1.1 — Diagnóstico histórico"
-              aria-label="Recolher tópico 1.1 — Diagnóstico histórico">
-              <span class="collapse-label">Recolher tópico</span>
-              <span class="collapse-icon" aria-hidden="true">−</span>
-            </button>
-            <div class="chapter-heading">
+        </div></section><section id="historico" class="splide__slide page content chapter" data-topic="historico" data-label="Diagnóstico histórico" data-number="1.1" data-block="1" aria-label="Diagnóstico histórico" tabindex="-1"><div class="chapter-heading">
               <span class="chapter-number">1.1</span>
               <div>
                 <p class="eyebrow">BLOCO 1 · O DIAGNÓSTICO</p>
@@ -353,36 +246,31 @@
                 posteriormente, o COEx, suas participações limitaram-se aos aspectos formais e operacionais da condução
                 processual.</p>
             </div>
-            <!-- Conteúdo do tópico 1.1: recolhido pelo botão acima; o título permanece visível. -->
-            <div class="copec-topic-content" id="conteudo-historico" data-collapse-panel="topic">
-              <div class="copec-cases">
+            <div class="copec-topic-content" id="conteudo-historico"><h3 class="diagnostic-title" id="experiencias-passadas">Experiências enfrentadas no passado...</h3>
+              <div class="copec-cases" aria-labelledby="experiencias-passadas">
                 <figure>
-                  <img class="copec-photo" src="assets/lince.jpg" alt="Viatura Lince" width="341" height="226"
-                    loading="lazy">
+                  <img class="copec-photo" src="assets/lince.jpg" alt="Viatura Lince" width="341" height="226" loading="lazy" draggable="false">
                   <figcaption>
                     <span>MULTITAREFA</span>
                     <strong>VTML Lince K2</strong>
                   </figcaption>
                 </figure>
                 <figure>
-                  <img class="copec-photo" src="assets/centauro.jpg" alt="Viatura Centauro" width="454" height="302"
-                    loading="lazy">
+                  <img class="copec-photo" src="assets/centauro.jpg" alt="Viatura Centauro" width="454" height="302" loading="lazy" draggable="false">
                   <figcaption>
                     <span>CAVALARIA</span>
                     <strong>VBC Cav 8x8 Centauro II</strong>
                   </figcaption>
                 </figure>
                 <figure>
-                  <img class="copec-photo" src="assets/atmos.jpg" alt="Obuseiro ATMOS sobre rodas" width="454"
-                    height="303" loading="lazy">
+                  <img class="copec-photo" src="assets/atmos.jpg" alt="Obuseiro ATMOS sobre rodas" width="454" height="303" loading="lazy" draggable="false">
                   <figcaption>
                     <span>ARTILHARIA</span>
                     <strong>VBC OAP 155 mm Atmos</strong>
                   </figcaption>
                 </figure>
                 <figure>
-                  <img class="copec-photo" src="assets/black-hawk.jpg" alt="Helicóptero Black Hawk" width="455"
-                    height="302" loading="lazy">
+                  <img class="copec-photo" src="assets/black-hawk.jpg" alt="Helicóptero Black Hawk" width="455" height="302" loading="lazy" draggable="false">
                   <figcaption>
                     <span>AVIAÇÃO DO EXÉRCITO</span>
                     <strong>UH-2A (UH-60M) Black Hawk</strong>
@@ -393,7 +281,7 @@
                 <div>
                   <span>Chefias atuando isoladamente</span>
                   <i>→</i>
-                  <strong style="color: orange">Processos com vida própria</strong>
+                  <strong class="text-emphasis">Processos com vida própria</strong>
                   <i>→</i>
                   <span>Ausência de captura e retenção de conhecimento</span>
                 </div>
@@ -401,7 +289,8 @@
                   âmbito
                   das Chefias, a rotatividade acaba por pulverizar a experiência e expertise individuais.</p>
               </div>
-              <div class="copec-columns ">
+              </div></section><section id="historico-2" class="splide__slide page content chapter" data-topic="historico" data-label="Problemas observados" data-number="1.1" data-block="1" aria-label="Problemas observados" tabindex="-1"><div class="continuation"><p class="folio">1.1 · Diagnóstico histórico</p><h2>Acontecimentos observados</h2></div><div class="copec-topic-content" id="conteudo-historico-2"><h3 class="diagnostic-title" id="problemas-observados">...demonstraram problemas!!!</h3>
+              <div class="copec-columns diagnostic-problems" aria-labelledby="problemas-observados">
                 <article>
                   <span class="copec-index">1</span>
                   <h3>Padronização insuficiente</h3>
@@ -418,21 +307,7 @@
                   <p>Fragilidades de instrução e de rastreabilidade das decisões.</p>
                 </article>
               </div>
-            </div>
-          </div>
-        </section>
-        <!-- FIM DO TÓPICO 1.1. -->
-        <!-- INÍCIO DO TÓPICO 1.2 — Limites do modelo. Âncora: #limites. -->
-        <section id="limites" data-block="1" data-number="1.2" class="chapter section " data-label="Limites do modelo">
-          <div class="wrap">
-            <button class="copec-collapse-toggle copec-topic-toggle" type="button" data-collapse="topic"
-              aria-expanded="true" aria-controls="conteudo-limites" hidden
-              data-collapse-context="tópico 1.2 — Limites do modelo"
-              aria-label="Recolher tópico 1.2 — Limites do modelo">
-              <span class="collapse-label">Recolher tópico</span>
-              <span class="collapse-icon" aria-hidden="true">−</span>
-            </button>
-            <div class="chapter-heading">
+            </div></section><section id="limites" class="splide__slide page content chapter" data-topic="limites" data-label="Limites do modelo" data-number="1.2" data-block="1" aria-label="Limites do modelo" tabindex="-1"><div class="chapter-heading">
               <span class="chapter-number">1.2</span>
               <div>
                 <p class="eyebrow">BLOCO 1 · O GARGALO HISTÓRICO</p>
@@ -442,25 +317,23 @@
                 Exército
                 atuava sobretudo nos ajustes normativos, processuais e procedimentais.</p>
             </div>
-            <!-- Conteúdo do tópico 1.2: recolhido pelo botão acima; o título permanece visível. -->
-            <div class="copec-topic-content" id="conteudo-limites" data-collapse-panel="topic">
-              <ol class="copec-flow">
-                <li>
-                  <span style="color: gold;">ORIGEM COMPARTIMENTADA</span>
-                  <h3>Chefias do COLOG</h3>
-                  <p>Estruturação do planejamento e concentração de tarefas de análise do processo decisório da seleção.
+            <div class="copec-topic-content" id="conteudo-limites"><ol class="copec-equation" id="limites-em-diagrama" aria-label="Origem compartimentada somada à intervenção tardia resulta em ineficiência de esforços">
+                <li class="equation-term">
+                  <div class="equation-emblem" aria-hidden="true"><span><svg class="icon" aria-hidden="true"><use href="#layers"></use></svg></span></div>
+                  <span class="diagram-kicker">ORIGEM COMPARTIMENTADA</span>
+                  <h3>Chefias do COLOG</h3><p>Estruturação do planejamento e concentração de tarefas de análise do processo decisório da seleção.
                   </p>
                 </li>
-                <li>
-                  <span style="color: orange;">INTERVENÇÃO TARDIA</span>
-                  <h3>COEx</h3>
-                  <p>Ajustes em processos já modelados, com participação limitada nas regras do negócio e na modelagem
+                <li class="equation-term"><span class="equation-operator" aria-hidden="true">+</span>
+                  <div class="equation-emblem" aria-hidden="true"><span><svg class="icon" aria-hidden="true"><use href="#clock"></use></svg></span></div>
+                  <span class="diagram-kicker">INTERVENÇÃO TARDIA</span>
+                  <h3>COEx</h3><p>Ajustes em processos já modelados, com participação limitada nas regras do negócio e na modelagem
                     técnica, orçamentária e financeira.</p>
                 </li>
-                <li>
-                  <span style="color: red;">CONSEQUÊNCIA</span>
-                  <h3>Ineficiência de Esforços</h3>
-                  <p>
+                <li class="equation-term"><span class="equation-operator" aria-hidden="true">=</span>
+                  <div class="equation-emblem" aria-hidden="true"><span><svg class="icon" aria-hidden="true"><use href="#chart"></use></svg></span></div>
+                  <span class="diagram-kicker">CONSEQUÊNCIA</span>
+                  <h3>Ineficiência de Esforços</h3><p>
                     <u>Deslocamento de pessoal</u> das Chefias voltado para as atividades da gestão da cadeia
                     logística em tarefas especializadas de seleção e contratação.<br> Por sua vez, o COEx, estrutura
                     mais capacitada para a condução administrativa do processo à época (COEx), <u>não dispunha de
@@ -479,7 +352,7 @@
                     processo.</p>
                 </div>
               </div>
-              <div class="copec-subheading">
+              </div></section><section id="limites-2" class="splide__slide page content chapter" data-topic="limites" data-label="Limitações do modelo" data-number="1.2" data-block="1" aria-label="Limitações do modelo" tabindex="-1"><div class="continuation"><p class="folio">1.2 · Limites do modelo</p><h2>Limitações do modelo</h2></div><div class="copec-topic-content" id="conteudo-limites-2"><div class="copec-subheading">
                 <p class="eyebrow">AS TRÊS LIMITAÇÕES IDENTIFICADAS A SEREM SUPERADAS</p>
                 <h3>Processo → Instalações → Especialistas.</h3>
               </div>
@@ -500,32 +373,9 @@
                   <p>Escassez de militares especializados e necessidade de capacitação permanente.</p>
                 </article>
               </div>
-            </div>
-          </div>
-        </section>
-        <!-- FIM DO TÓPICO 1.2. -->
-      </div>
-      <!-- FIM DO BLOCO 1 — DIAGNÓSTICO. -->
-    </div>
-    <div class="copec-block-group" id="grupo-bloco-2">
-      <!-- BLOCO 2 — BASE TÉCNICA: cabeçalho e índice dos tópicos. -->
-      <div class="copec-block-divider" id="bloco-2" data-block="2" role="region" aria-labelledby="bloco-2-titulo">
-        <div class="wrap">
-          <div class="copec-block-heading">
-            <span class="copec-block-number">BLOCO <strong>2</strong>
-            </span>
-            <div>
-              <h2 id="bloco-2-titulo">Base técnica</h2>
+            </div></section><section id="bloco-2" class="splide__slide page divider" data-topic="bloco-2" data-label="Base técnica" data-number="Bloco 2" data-block="2" aria-label="Base técnica" tabindex="-1"><div class="divider-photo" style="--photo:url(assets/black-hawk.jpg)" aria-hidden="true"></div><div class="divider-copy"><div class="folio">Bloco 02 / 04</div><h2 id="bloco-2-titulo">Base técnica</h2>
               <p>A experiência da AAC, a capacitação e a articulação institucional.</p>
-            </div>
-            <button class="copec-collapse-toggle copec-block-toggle" type="button" data-collapse="block"
-              aria-expanded="true" aria-controls="conteudo-bloco-2" hidden
-              data-collapse-context="bloco 2 — Base técnica" aria-label="Recolher bloco 2 — Base técnica">
-              <span class="collapse-label">Recolher bloco</span>
-              <span class="collapse-icon" aria-hidden="true">−</span>
-            </button>
-          </div>
-          <nav class="copec-block-topics" aria-label="Tópicos do Bloco 2">
+            <nav class="copec-block-topics" aria-label="Tópicos do Bloco 2">
             <a href="#aac">
               <span>2.1</span>A AAC como
               embrião</a>
@@ -534,22 +384,7 @@
             <a href="#referencia">
               <span>2.3</span>Articulação e COPAC</a>
           </nav>
-        </div>
-      </div>
-      <!-- INÍCIO DO CONTEÚDO DO BLOCO 2: tópicos 2.1 a 2.3. -->
-      <div class="copec-block-content" id="conteudo-bloco-2" data-collapse-panel="block">
-        <!-- INÍCIO DO TÓPICO 2.1 — A AAC como embrião. Âncora: #aac. -->
-        <section id="aac" data-block="2" data-number="2.1" class="chapter section tinted"
-          data-label="A AAC como embrião">
-          <div class="wrap">
-            <button class="copec-collapse-toggle copec-topic-toggle" type="button" data-collapse="topic"
-              aria-expanded="true" aria-controls="conteudo-aac" hidden
-              data-collapse-context="tópico 2.1 — A AAC como embrião"
-              aria-label="Recolher tópico 2.1 — A AAC como embrião">
-              <span class="collapse-label">Recolher tópico</span>
-              <span class="collapse-icon" aria-hidden="true">−</span>
-            </button>
-            <div class="chapter-heading">
+        </div></section><section id="aac" class="splide__slide page content chapter" data-topic="aac" data-label="A AAC como embrião" data-number="2.1" data-block="2" aria-label="A AAC como embrião" tabindex="-1"><div class="chapter-heading">
               <span class="chapter-number">2.1</span>
               <div>
                 <p class="eyebrow">BLOCO 2 · O EMBRIÃO TÉCNICO</p>
@@ -558,30 +393,7 @@
               <p class="heading-aside">A reunião de especialistas dedicados aos sistemas complexos inicia a correção da
                 fragmentação e aproxima planejamento, assessoramento e gerenciamento.</p>
             </div>
-            <!-- Conteúdo do tópico 2.1: recolhido pelo botão acima; o título permanece visível. -->
-            <div class="copec-topic-content" id="conteudo-aac" data-collapse-panel="topic">
-              <div class="copec-current">
-                <div>
-                  <strong>1</strong>
-                  <span>Oficial-General</span>
-                </div>
-                <b>+</b>
-                <div>
-                  <strong>4</strong>
-                  <span>Oficiais Superiores</span>
-                </div>
-                <b>=</b>
-                <div>
-                  <strong style="color: red">5</strong>
-                  <span style="color: red">Total</span>
-                </div>
-                
-                <p>
-                  <strong>Estrutura atual da AAC.</strong>
-                  <br> Um dos quatro Oficiais Superiores ainda <span style="color: red"><u>aguarda apresentação</u></span>.
-                </p>
-              </div>
-              <div class="copec-columns ">
+            <div class="copec-topic-content" id="conteudo-aac"><div class="proposal-current"><h3>Equipe atual · 4 integrantes</h3><ul class="proposal-names"><li>Gen Cordeiro</li><li>Cel Lauria</li><li>Cel Brito</li><li>Maj Jennifer</li></ul></div><div class="copec-columns ">
                 <article>
                   <span class="copec-index">1</span>
                   <h3>Assessoramento direto</h3>
@@ -598,36 +410,31 @@
                   <p>Conexão entre obtenção, produção, suporte logístico e contratos de compensação.</p>
                 </article>
               </div>
-              <div class="copec-subheading">
+              </div></section><section id="aac-2" class="splide__slide page content chapter" data-topic="aac" data-label="Cinco pilares de atuação" data-number="2.1" data-block="2" aria-label="Cinco pilares de atuação" tabindex="-1"><div class="continuation"><p class="folio">2.1 · A AAC como embrião</p><h2>Cinco pilares de atuação</h2></div><div class="copec-topic-content" id="conteudo-aac-2"><div class="copec-subheading">
                 <p class="eyebrow">CINCO PILARES DE ATUAÇÃO</p>
                 <h3>Competências que precisam permanecer.</h3>
                 <p>Selecione um pilar para explorar sua contribuição.</p>
               </div>
               <div class="copec-tabs" data-tab-group="pilares">
                 <div class="copec-tablist" role="tablist" aria-label="Pilares da AAC">
-                  <button id="pilares-tab-0" role="tab" aria-controls="pilares-panel-0" aria-selected="true"
-                    tabindex="0">
+                  <button id="pilares-tab-0" role="tab" aria-controls="pilares-panel-0" aria-selected="true" tabindex="0">
                     <span>1</span>
                     <strong>Planejamento</strong>
                   </button>
-                  <button id="pilares-tab-1" role="tab" aria-controls="pilares-panel-1" aria-selected="false"
-                    tabindex="-1">
+                  <button id="pilares-tab-1" role="tab" aria-controls="pilares-panel-1" aria-selected="false" tabindex="-1">
                     <span>2</span>
                     <strong>Gerenciamento</strong>
                   </button>
-                  <button id="pilares-tab-2" role="tab" aria-controls="pilares-panel-2" aria-selected="false"
-                    tabindex="-1">
+                  <button id="pilares-tab-2" role="tab" aria-controls="pilares-panel-2" aria-selected="false" tabindex="-1">
                     <span>3</span>
                     <strong>Ciclo de
                       vida</strong>
                   </button>
-                  <button id="pilares-tab-3" role="tab" aria-controls="pilares-panel-3" aria-selected="false"
-                    tabindex="-1">
+                  <button id="pilares-tab-3" role="tab" aria-controls="pilares-panel-3" aria-selected="false" tabindex="-1">
                     <span>4</span>
                     <strong>Fiscalização</strong>
                   </button>
-                  <button id="pilares-tab-4" role="tab" aria-controls="pilares-panel-4" aria-selected="false"
-                    tabindex="-1">
+                  <button id="pilares-tab-4" role="tab" aria-controls="pilares-panel-4" aria-selected="false" tabindex="-1">
                     <span>5</span>
                     <strong>Padronização e conhecimento</strong>
                   </button>
@@ -670,8 +477,8 @@
                   </div>
                 </div>
               </div>
-              <div class="copec-subheading">
-                <p class="eyebrow">PORTFÓLIO DE SMEM</p>
+              </div></section><section id="aac-3" class="splide__slide page content chapter" data-topic="aac" data-label="Participação atual da AAC" data-number="2.1" data-block="2" aria-label="Participação atual da AAC" tabindex="-1"><div class="continuation"><p class="folio">2.1 · A AAC como embrião</p><h2>Participação atual da AAC</h2></div><div class="copec-topic-content" id="conteudo-aac-3"><div class="copec-subheading">
+                <p class="eyebrow">PARTICIPAÇÃO ATUAL DA AAC</p>
                 <h3>SMEM de ontem, de hoje e do futuro.</h3>
               </div>
               <div class="copec-portfolio">
@@ -699,31 +506,16 @@
                 </details>
               </div>
               <div class="copec-work">
-                <h3>Frentes simultâneas de trabalho</h3>
+                <h3>Frentes de trabalho em andamento</h3>
                 <ul>
-                  <li>Revisão das Instruções Reguladoras de Obtenções Complexas.</li>
-                  <li>Análise multicritério aplicada à AAAe de Média Altura.</li>
-                  <li>Estudos preliminares para ATMOS 155 mm e VBC Fuz / VBC CC.</li>
-                  <li>Assessoramento técnico ao SAPR Categoria 3.</li>
-                  <li>Participação em seminários institucionais.</li>
+                  <li>Revisando as Instruções Reguladoras de Obtenções Complexas.</li>
+                  <li>Realizando a análise multicritério aplicada à AAAe de Média Altura.</li>
+                  <li>Aguardando a definição da Diretriz de Obtenção da VBC Fuz / VBC CC.</li>
+                  <li>Assessoramento técnico ao SARP Categoria 3.</li>
+                  <li>Participando, como instruntor e instruendo, de cursos, estágios e seminários institucionais.</li>
                 </ul>
               </div>
-            </div>
-          </div>
-        </section>
-        <!-- FIM DO TÓPICO 2.1. -->
-        <!-- INÍCIO DO TÓPICO 2.2 — Capacitação científica. Âncora: #capacitacao. -->
-        <section id="capacitacao" data-block="2" data-number="2.2" class="chapter section "
-          data-label="Capacitação científica">
-          <div class="wrap">
-            <button class="copec-collapse-toggle copec-topic-toggle" type="button" data-collapse="topic"
-              aria-expanded="true" aria-controls="conteudo-capacitacao" hidden
-              data-collapse-context="tópico 2.2 — Capacitação científica"
-              aria-label="Recolher tópico 2.2 — Capacitação científica">
-              <span class="collapse-label">Recolher tópico</span>
-              <span class="collapse-icon" aria-hidden="true">−</span>
-            </button>
-            <div class="chapter-heading">
+            </div></section><section id="capacitacao" class="splide__slide page content chapter" data-topic="capacitacao" data-label="Capacitação científica" data-number="2.2" data-block="2" aria-label="Capacitação científica" tabindex="-1"><div class="chapter-heading">
               <span class="chapter-number">2.2</span>
               <div>
                 <p class="eyebrow">BLOCO 2 · OS MESTRADOS ESPECÍFICOS</p>
@@ -733,9 +525,7 @@
                 voltada
                 às aquisições complexas reúne linhas de pesquisa complementares para fortalecer a atuação da AAC.</p>
             </div>
-            <!-- Conteúdo do tópico 2.2: recolhido pelo botão acima; o título permanece visível. -->
-            <div class="copec-topic-content" id="conteudo-capacitacao" data-collapse-panel="topic">
-              <div class="copec-research">
+            <div class="copec-topic-content" id="conteudo-capacitacao"><div class="copec-research">
                 <article>
                   <span>1</span>
                   <div>
@@ -780,22 +570,7 @@
                   </p>
                 </div>
               </div>
-            </div>
-          </div>
-        </section>
-        <!-- FIM DO TÓPICO 2.2. -->
-        <!-- INÍCIO DO TÓPICO 2.3 — Articulação e COPAC. Âncora: #referencia. -->
-        <section id="referencia" data-block="2" data-number="2.3" class="chapter section"
-          data-label="Articulação e COPAC">
-          <div class="wrap">
-            <button class="copec-collapse-toggle copec-topic-toggle" type="button" data-collapse="topic"
-              aria-expanded="true" aria-controls="conteudo-referencia" hidden
-              data-collapse-context="tópico 2.3 — Articulação e COPAC"
-              aria-label="Recolher tópico 2.3 — Articulação e COPAC">
-              <span class="collapse-label">Recolher tópico</span>
-              <span class="collapse-icon" aria-hidden="true">−</span>
-            </button>
-            <div class="chapter-heading">
+            </div></section><section id="referencia" class="splide__slide page content chapter" data-topic="referencia" data-label="Articulação e COPAC" data-number="2.3" data-block="2" aria-label="Articulação e COPAC" tabindex="-1"><div class="chapter-heading">
               <span class="chapter-number">2.3</span>
               <div>
                 <p class="eyebrow">BLOCO 2 · ARTICULAÇÃO E REFERÊNCIA INTERFORÇAS</p>
@@ -804,124 +579,73 @@
               <p class="heading-aside">A liderança por Oficial-General favorece a interlocução com outras Chefias, COEx,
                 Órgãos de Direção Setorial e Órgão de Direção Geral.</p>
             </div>
-            <!-- Conteúdo do tópico 2.3: recolhido pelo botão acima; o título permanece visível. -->
-            <div class="copec-topic-content" id="conteudo-referencia" data-collapse-panel="topic">
-              <div class="copec-strategy">
-                <div class="copec-strategy-lead">
+            <div class="copec-topic-content strategy-frame" id="conteudo-referencia"><div class="copec-strategy-lead">
                   <p class="eyebrow">LIDERANÇA ESTRATÉGICA</p>
                   <h3>Oficial-General<br> na direção</h3>
                   <p>A experiência orçamentário-financeira de um General de Intendência, oriundo da chefia da AOFin e da
                     6ª SCh/EME,
                     fortalece a articulação institucional e a integração das decisões.</p>
                 </div>
-                <!-- Articulação em cartões HTML: figuras locais, conexões CSS e interação JavaScript. -->
-                <figure class="copec-articulation-map" aria-labelledby="articulation-title"
-                  aria-describedby="articulation-description">
-                  <h4 id="articulation-title">ARTICULAÇÃO</h4>
-                  <p id="articulation-description" class="articulation-intro">Três frentes de articulação convergem para
-                    a COPEC.</p>
-                  <div class="articulation-channels" role="group" aria-label="Frentes de articulação">
-                    <button class="articulation-card" type="button" data-articulation="interna" aria-pressed="false"
-                      aria-controls="articulation-destination articulation-status" disabled>
-                      <span class="articulation-card-title">INTERNA</span>
-                      <span class="articulation-symbol"><img src="assets/exercito.jpg"
-                          alt="Símbolo do Exército Brasileiro" width="736" height="1105" loading="lazy"></span>
-                      <span class="articulation-members"><span>Cmt
-                          Log</span><span>Chefias</span><span>COEx</span><span>ODS / ODG</span></span>
-                    </button>
-                    <button class="articulation-card" type="button" data-articulation="especifica" aria-pressed="false"
-                      aria-controls="articulation-destination articulation-status" disabled>
-                      <span class="articulation-card-title">ESPECÍFICA</span>
-                      <span class="articulation-symbol"><img src="assets/copac.jpeg" alt="Brasão da COPAC"
-                          loading="lazy" width="150" height="183"></span>
-                      <span class="articulation-card-rows"><span>COPAC · FAB</span><span>Referência
-                          interforças</span></span>
-                    </button>
-                    <button class="articulation-card" type="button" data-articulation="externa" aria-pressed="false"
-                      aria-controls="articulation-destination articulation-status" disabled>
-                      <span class="articulation-card-title">EXTERNA</span>
-                      <span class="articulation-symbol"><img src="assets/republica.png"
-                          alt="Brasão da República Federativa do Brasil" width="598" height="600" loading="lazy"></span>
-                      <span class="articulation-card-rows"><span>República Federativa do Brasil</span><span>Articulação
-                          externa</span></span>
-                    </button>
+                </div></section><section id="referencia-2" class="splide__slide page content chapter" data-topic="referencia" data-label="Diagrama de articulação" data-number="2.3" data-block="2" aria-label="Diagrama de articulação" tabindex="-1"><div class="continuation"><p class="folio">2.3 · Articulação e COPAC</p><h2>Diagrama de articulação</h2></div><div class="copec-topic-content strategy-frame" id="conteudo-referencia-2"><figure class="copec-articulation-diagram" aria-labelledby="articulation-title" aria-describedby="articulation-description">
+                  <h4 id="articulation-title" class="diagram-title">Articulação</h4>
+                  <p id="articulation-description" class="articulation-intro">Três frentes de articulação convergem para a COPEC.</p>
+                  <div class="articulation-layout">
+                    <div class="articulation-hub" id="articulation-destination">
+                      <div class="articulation-hub-content">
+                        <img src="assets/copec.png" alt="Brasão da COPEC" width="218" height="218" loading="lazy" draggable="false">
+                        <strong>COPEC</strong><small>Convergência das três frentes</small>
+                      </div>
+                    </div>
+                    <svg class="articulation-branches" preserveaspectratio="none" aria-hidden="true" viewBox="0 0 100 360">
+                      <path data-route="interna" d="M-12 143 C42 143 30 60 100 60"></path>
+                      <path data-route="especifica" d="M0 180 H100"></path>
+                      <path data-route="externa" d="M-12 217 C42 217 30 300 100 300"></path>
+                      <circle data-route="interna" cx="98" cy="60" r="4"></circle>
+                      <circle data-route="especifica" cx="98" cy="180" r="4"></circle>
+                      <circle data-route="externa" cx="98" cy="300" r="4"></circle>
+                    </svg>
+                    <div class="articulation-nodes" role="group" aria-label="Frentes de articulação">
+                      <button class="articulation-node" type="button" data-articulation="interna" aria-pressed="false" aria-controls="articulation-destination articulation-status" disabled>
+                        <span class="diagram-index" aria-hidden="true">01</span>
+                        <span class="articulation-node-copy"><strong>Interna</strong><span class="articulation-node-labels"><span>Cmt Log</span><span>Chefias</span><span>COEx</span><span>ODS / ODG</span></span></span>
+                        <img src="assets/exercito.jpg" alt="Símbolo do Exército Brasileiro" width="736" height="1105" loading="lazy" draggable="false">
+                      </button>
+                      <button class="articulation-node" type="button" data-articulation="especifica" aria-pressed="false" aria-controls="articulation-destination articulation-status" disabled>
+                        <span class="diagram-index" aria-hidden="true">02</span>
+                        <span class="articulation-node-copy"><strong>Específica</strong><span class="articulation-node-labels"><span>COPAC · FAB</span><span>Referência interforças</span></span></span>
+                        <img src="assets/copac.jpeg" alt="Brasão da COPAC" width="150" height="183" loading="lazy" draggable="false">
+                      </button>
+                      <button class="articulation-node" type="button" data-articulation="externa" aria-pressed="false" aria-controls="articulation-destination articulation-status" disabled>
+                        <span class="diagram-index" aria-hidden="true">03</span>
+                        <span class="articulation-node-copy"><strong>Externa</strong><span class="articulation-node-labels"><span>República Federativa do Brasil</span><span>Articulação externa</span></span></span>
+                        <img src="assets/republica.png" alt="Brasão da República Federativa do Brasil" width="598" height="600" loading="lazy" draggable="false">
+                      </button>
+                    </div>
                   </div>
-                  <!-- Conexões desenhadas com bordas e pseudoelementos CSS; não são imagens. -->
-                  <div class="articulation-bridge" aria-hidden="true">
-                    <span class="articulation-route" data-route="interna"></span>
-                    <span class="articulation-route" data-route="especifica"></span>
-                    <span class="articulation-route" data-route="externa"></span>
-                  </div>
-                  <div class="articulation-destination" id="articulation-destination">
-                    <img src="assets/copec.png" alt="Brasão da COPEC" loading="lazy" width="218" height="218">
-                    <div><span class="articulation-destination-label">CONVERGÊNCIA DAS TRÊS
-                        FRENTES</span><strong>COPEC</strong></div>
-                  </div>
-                  <figcaption>
-                    <span class="articulation-hint" hidden>Selecione uma frente para destacar sua ligação com a
-                      COPEC.</span>
-                    <span id="articulation-status" role="status" aria-live="polite" aria-atomic="true">Interna,
-                      específica e externa: articulação integrada.</span>
+                  <figcaption class="articulation-caption">
+                    <span class="articulation-hint" hidden>Selecione uma frente para destacar a ligação com a COPEC. Pressione Esc para limpar a seleção.</span>
+                    <span id="articulation-status" role="status" aria-live="polite" aria-atomic="true">Interna, específica e externa: articulação integrada.</span>
                   </figcaption>
                 </figure>
-              </div>
-            </div>
-          </div>
-        </section>
-        <!-- FIM DO TÓPICO 2.3. -->
-      </div>
-      <!-- FIM DO BLOCO 2 — BASE TÉCNICA. -->
-    </div>
-    <div class="copec-block-group" id="grupo-bloco-3">
-      <!-- BLOCO 3 — PROPOSTAS DA COPEC: cabeçalho e índice dos tópicos. -->
-      <div class="copec-block-divider" id="bloco-3" data-block="3" role="region" aria-labelledby="bloco-3-titulo">
-        <div class="wrap">
-          <div class="copec-block-heading">
-            <span class="copec-block-number">BLOCO <strong>3</strong>
-            </span>
-            <div>
-              <h2 id="bloco-3-titulo">Propostas da COPEC</h2>
+              </div></section><section id="bloco-3" class="splide__slide page divider" data-topic="bloco-3" data-label="Propostas da COPEC" data-number="Bloco 3" data-block="3" aria-label="Propostas da COPEC" tabindex="-1"><div class="divider-photo" style="--photo:url(assets/instalacoes-bloco-h.jpeg)" aria-hidden="true"></div><div class="divider-copy"><div class="folio">Bloco 03 / 04</div><h2 id="bloco-3-titulo">Propostas da COPEC</h2>
               <p>As cinco propostas em sequência, seguidas da formalização e das instalações.</p>
-            </div>
-            <button class="copec-collapse-toggle copec-block-toggle" type="button" data-collapse="block"
-              aria-expanded="true" aria-controls="conteudo-bloco-3" hidden
-              data-collapse-context="bloco 3 — Propostas da COPEC" aria-label="Recolher bloco 3 — Propostas da COPEC">
-              <span class="collapse-label">Recolher bloco</span>
-              <span class="collapse-icon" aria-hidden="true">−</span>
-            </button>
-          </div>
-          <nav class="copec-block-topics" aria-label="Tópicos do Bloco 3">
+            <nav class="copec-block-topics" aria-label="Tópicos do Bloco 3">
             <a href="#identidade">
               <span>3.1</span>Identidade
               da COPEC</a>
             <a href="#estrutura">
-              <span>3.2</span>Estrutura e núcleos</a>
+              <span>3.2</span>Estrutura funcional</a>
             <a href="#ciclo">
               <span>3.3</span>Guarda do processo</a>
             <a href="#transicao">
               <span>3.4</span>Marco de
               transferência</a>
             <a href="#pessoal">
-              <span>3.5</span>Efetivo de 21 militares</a>
+              <span>3.5</span>Efetivo previsto para 2027</a>
             <a href="#normas">
               <span>3.6</span>Formalização e instalações</a>
           </nav>
-        </div>
-      </div>
-      <!-- INÍCIO DO CONTEÚDO DO BLOCO 3: tópicos 3.1 a 3.6. -->
-      <div class="copec-block-content" id="conteudo-bloco-3" data-collapse-panel="block">
-        <!-- INÍCIO DO TÓPICO 3.1 — Identidade da COPEC. Âncora: #identidade. -->
-        <section id="identidade" data-block="3" data-number="3.1" class="chapter section "
-          data-label="Identidade da COPEC">
-          <div class="wrap">
-            <button class="copec-collapse-toggle copec-topic-toggle" type="button" data-collapse="topic"
-              aria-expanded="true" aria-controls="conteudo-identidade" hidden
-              data-collapse-context="tópico 3.1 — Identidade da COPEC"
-              aria-label="Recolher tópico 3.1 — Identidade da COPEC">
-              <span class="collapse-label">Recolher tópico</span>
-              <span class="collapse-icon" aria-hidden="true">−</span>
-            </button>
-            <div class="chapter-heading">
+        </div></section><section id="identidade" class="splide__slide page content chapter" data-topic="identidade" data-label="Identidade da COPEC" data-number="3.1" data-block="3" aria-label="Identidade da COPEC" tabindex="-1"><div class="chapter-heading">
               <span class="chapter-number">3.1</span>
               <div>
                 <p class="eyebrow">BLOCO 3 · PROPOSTA 1</p>
@@ -930,35 +654,37 @@
               <p class="heading-aside">A mudança de identidade proposta dá permanência à capacidade técnica e
                 representatividade externa à condução das obtenções estratégicas complexas.</p>
             </div>
-            <!-- Conteúdo do tópico 3.1: recolhido pelo botão acima; o título permanece visível. -->
-            <div class="copec-topic-content" id="conteudo-identidade" data-collapse-panel="topic">
-              <div class="copec-identity-shift">
-                <article>
-                  <span>SITUAÇÃO DE PARTIDA</span>
-                  <img class="copec-proposed-emblem" src="assets/aac.png"
-                    alt="Emblema da Assessoria de Aquisições Complexas (AAC)" width="1254"
-                    height="1254" loading="lazy">
-                  <h3>AAC</h3>
-                  <p>Assessoria de Aquisições Complexas</p>
-                  <ul>
-                    <li>Apoio técnico interno.</li>
-                    <li>Especialistas reunidos em uma estrutura de assessoramento.</li>
-                    <li>Base para a evolução institucional.</li>
-                  </ul>
+            <div class="copec-topic-content" id="conteudo-identidade"><div class="identity-compare" id="comparacao-identidade" role="group" aria-label="Da situação de partida à evolução proposta">
+                <article class="identity-side" data-identity="aac">
+                  <div class="identity-copy">
+                    <span class="diagram-kicker">SITUAÇÃO DE PARTIDA</span>
+                    <h3>AAC</h3><p class="identity-full-name">Assessoria de Aquisições Complexas</p>
+                    <ol><li><span class="identity-index" aria-hidden="true">01</span><span>Apoio técnico interno.</span></li><li><span class="identity-index" aria-hidden="true">02</span><span>Especialistas reunidos em uma estrutura de assessoramento.</span></li><li><span class="identity-index" aria-hidden="true">03</span><span>Base para a evolução institucional.</span></li></ol>
+                  </div>
+                  <div class="identity-ring">
+                    <svg aria-hidden="true" viewBox="0 0 200 200">
+                      <circle cx="100" cy="100" r="91"></circle>
+                      <defs><path id="nome-curvo-aac" d="M 37.65,136 A 72,72 0 1,1 162.35,136"></path></defs>
+                      <text text-anchor="middle"><textpath href="#nome-curvo-aac" startoffset="50%">ASSESSORIA DE AQUISIÇÕES COMPLEXAS</textpath></text>
+                    </svg>
+                    <img src="assets/aac.png" alt="Emblema da Assessoria de Aquisições Complexas (AAC)" width="1254" height="1254" loading="lazy" draggable="false">
+                  </div>
                 </article>
-                <b aria-hidden="true">→</b>
-                <article>
-                  <span>EVOLUÇÃO PROPOSTA</span>
-                  <img class="copec-proposed-emblem" src="assets/copec.png"
-                    alt="Símbolo proposto da Comissão de Obtenção de Produtos Estratégicos Complexos" width="218"
-                    height="218" loading="lazy">
-                  <h3>COPEC</h3>
-                  <p>Comissão de Obtenção de Produtos Estratégicos Complexos</p>
-                  <ul>
-                    <li>Órgão executivo central e permanente.</li>
-                    <li>Ligação direta ao Comandante Logístico.</li>
-                    <li>Representatividade perante a BIDS nacional e internacional.</li>
-                  </ul>
+                <span class="identity-arrow" aria-hidden="true">→</span>
+                <article class="identity-side" data-identity="copec">
+                  <div class="identity-copy">
+                    <span class="diagram-kicker">EVOLUÇÃO PROPOSTA</span>
+                    <h3>COPEC</h3><p class="identity-full-name">Comissão de Obtenções de Produtos Estratégicos Complexos</p>
+                    <ol><li><span class="identity-index" aria-hidden="true">01</span><span>Órgão executivo central e permanente.</span></li><li><span class="identity-index" aria-hidden="true">02</span><span>Ligação direta ao Comandante Logístico.</span></li><li><span class="identity-index" aria-hidden="true">03</span><span>Representatividade perante a BIDS nacional e internacional.</span></li></ol>
+                  </div>
+                  <div class="identity-ring">
+                    <svg aria-hidden="true" viewBox="0 0 200 200">
+                      <circle cx="100" cy="100" r="91"></circle>
+                      <defs><path id="nome-curvo-copec" d="M 37.65,136 A 72,72 0 1,1 162.35,136"></path></defs>
+                      <text text-anchor="middle" textlength="288" lengthadjust="spacingAndGlyphs"><textpath href="#nome-curvo-copec" startoffset="50%">Comissão de Obtenções de Produtos Estratégicos COMPLEXOS</textpath></text>
+                    </svg>
+                    <img src="assets/copec.png" alt="Símbolo proposto da Comissão de Obtenções de Produtos Estratégicos Complexos" width="218" height="218" loading="lazy" draggable="false">
+                  </div>
                 </article>
               </div>
               <div class="copec-callout">
@@ -984,159 +710,15 @@
                 <a href="#pessoal">
                   <b>5</b>Pessoal</a>
               </div>
-            </div>
-          </div>
-        </section>
-        <!-- FIM DO TÓPICO 3.1. -->
-        <!-- INÍCIO DO TÓPICO 3.2 — Estrutura e núcleos. Âncora: #estrutura. -->
-        <section id="estrutura" data-block="3" data-number="3.2" class="chapter section tinted"
-          data-label="Estrutura e núcleos">
-          <div class="wrap">
-            <button class="copec-collapse-toggle copec-topic-toggle" type="button" data-collapse="topic"
-              aria-expanded="true" aria-controls="conteudo-estrutura" hidden
-              data-collapse-context="tópico 3.2 — Estrutura e núcleos"
-              aria-label="Recolher tópico 3.2 — Estrutura e núcleos">
-              <span class="collapse-label">Recolher tópico</span>
-              <span class="collapse-icon" aria-hidden="true">−</span>
-            </button>
-            <div class="chapter-heading">
+            </div></section><section id="estrutura" class="splide__slide page content chapter" data-topic="estrutura" data-label="Estrutura funcional" data-number="3.2" data-block="3" aria-label="Estrutura funcional" tabindex="-1"><div class="chapter-heading">
               <span class="chapter-number">3.2</span>
               <div>
                 <p class="eyebrow">BLOCO 3 · PROPOSTA 2</p>
-                <h2>Uma direção permanente.<br> Núcleos ativados sob demanda.</h2>
+                <h2>Chefia e Vice-Chefia da COPEC</h2>
               </div>
-              <p class="heading-aside">A estrutura proposta combina Presidência, Vice-Presidência e duas divisões, com
-                cinco
-                núcleos técnicos mobilizados conforme as encomendas.</p>
+              <p class="heading-aside">A proposta para 2027 reúne oito áreas funcionais sob a coordenação da Chefia e da Vice-Chefia, responsáveis pela integração e pela supervisão das atividades.</p>
             </div>
-            <!-- Conteúdo do tópico 3.2: recolhido pelo botão acima; o título permanece visível. -->
-            <div class="copec-topic-content" id="conteudo-estrutura" data-collapse-panel="topic">
-              <div class="copec-org" aria-label="Organograma proposto da COPEC">
-                <!-- A chave à direita destaca a ligação direta entre Comando e Presidência. -->
-                <div class="copec-org-chart">
-                  <div class="copec-org-direct">
-                    <div class="copec-org-node command">
-                      <strong>Comandante Logístico</strong><small>Autoridade Máxima</small>
-                    </div>
-                    <span class="copec-org-line" aria-hidden="true"></span>
-                    <div class="copec-org-node president">
-                      <strong>Presidência da COPEC</strong><small>Oficial-General</small>
-                    </div>
-                    <div class="copec-direct-note">
-                      <svg viewBox="0 0 28 180" preserveAspectRatio="none" aria-hidden="true">
-                        <path d="M1 2 Q15 2 15 14 L15 78 Q15 90 27 90 Q15 90 15 102 L15 166 Q15 178 1 178"></path>
-                      </svg>
-                      <span>Em Ligação<br>Direta</span>
-                    </div>
-                  </div>
-                  <span class="copec-org-line" aria-hidden="true"></span>
-                  <div class="copec-org-node vice"><strong>Vice-Presidência</strong></div>
-                  <span class="copec-org-line" aria-hidden="true"></span>
-                  <div class="copec-divisions">
-                    <div class="copec-org-node"><strong>Divisão de Coordenação<br> e Integração</strong></div>
-                    <div class="copec-org-node"><strong>Divisão Administrativa<br> e Apoio</strong></div>
-                  </div>
-                </div>
-                <div class="copec-activation">
-                  <span>NÚCLEOS TÉCNICOS · ATIVAÇÃO POR DEMANDA</span>
-                  <p>Selecione um núcleo para conhecer sua contribuição no arranjo proposto.</p>
-                </div>
-                <div class="copec-tabs" data-tab-group="nucleos">
-                  <div class="copec-tablist" role="tablist" aria-label="Núcleos técnicos da COPEC">
-                    <button id="nucleos-tab-0" role="tab" aria-controls="nucleos-panel-0" aria-selected="true"
-                      tabindex="0">
-                      <span>1</span>
-                      <strong>Planejamento e riscos</strong>
-                    </button>
-                    <button id="nucleos-tab-1" role="tab" aria-controls="nucleos-panel-1" aria-selected="false"
-                      tabindex="-1">
-                      <span>2</span>
-                      <strong>Orçamentário e financeiro</strong>
-                    </button>
-                    <button id="nucleos-tab-2" role="tab" aria-controls="nucleos-panel-2" aria-selected="false"
-                      tabindex="-1">
-                      <span>3</span>
-                      <strong>Suporte logístico integrado</strong>
-                    </button>
-                    <button id="nucleos-tab-3" role="tab" aria-controls="nucleos-panel-3" aria-selected="false"
-                      tabindex="-1">
-                      <span>4</span>
-                      <strong>Offset e precificação</strong>
-                    </button>
-                    <button id="nucleos-tab-4" role="tab" aria-controls="nucleos-panel-4" aria-selected="false"
-                      tabindex="-1">
-                      <span>5</span>
-                      <strong>Acompanhamento e controle</strong>
-                    </button>
-                  </div>
-                  <div class="copec-tabpanel" id="nucleos-panel-0" role="tabpanel" aria-labelledby="nucleos-tab-0">
-                    <span class="copec-panel-index">1</span>
-                    <div>
-                      <h3>Antecipar decisões e riscos.</h3>
-                      <p>Articular o planejamento da obtenção, os estudos preliminares e a identificação e o tratamento
-                        dos
-                        riscos do processo.</p>
-                    </div>
-                  </div>
-                  <div class="copec-tabpanel" id="nucleos-panel-1" role="tabpanel" aria-labelledby="nucleos-tab-1"
-                    hidden>
-                    <span class="copec-panel-index">2</span>
-                    <div>
-                      <h3>Conectar a solução aos recursos.</h3>
-                      <p>Integrar as condições orçamentárias e financeiras, as propostas comerciais e a engenharia
-                        financeira
-                        da obtenção.</p>
-                    </div>
-                  </div>
-                  <div class="copec-tabpanel" id="nucleos-panel-2" role="tabpanel" aria-labelledby="nucleos-tab-2"
-                    hidden>
-                    <span class="copec-panel-index">3</span>
-                    <div>
-                      <h3>Preparar a sustentação do sistema.</h3>
-                      <p>Acompanhar o planejamento logístico e a verificação das entregas de suporte necessárias à
-                        transição
-                        para as Chefias.</p>
-                    </div>
-                  </div>
-                  <div class="copec-tabpanel" id="nucleos-panel-3" role="tabpanel" aria-labelledby="nucleos-tab-3"
-                    hidden>
-                    <span class="copec-panel-index">4</span>
-                    <div>
-                      <h3>Conectar compensações e valor.</h3>
-                      <p>Integrar os acordos de compensação à obtenção e apoiar a análise de preços e dos compromissos
-                        assumidos.</p>
-                    </div>
-                  </div>
-                  <div class="copec-tabpanel" id="nucleos-panel-4" role="tabpanel" aria-labelledby="nucleos-tab-4"
-                    hidden>
-                    <span class="copec-panel-index">5</span>
-                    <div>
-                      <h3>Manter a visão das entregas.</h3>
-                      <p>Consolidar o acompanhamento dos contratos, as evidências de execução e as informações para a
-                        prestação de contas.</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <p class="copec-note">Representação funcional da proposta: as divisões integram e apoiam a atuação dos
-                cinco
-                núcleos. O detalhamento de subordinações e atribuições deverá compor o ato de criação.</p>
-            </div>
-          </div>
-        </section>
-        <!-- FIM DO TÓPICO 3.2. -->
-        <!-- INÍCIO DO TÓPICO 3.3 — Guarda do processo. Âncora: #ciclo. -->
-        <section id="ciclo" data-block="3" data-number="3.3" class="chapter section tinted"
-          data-label="Guarda do processo">
-          <div class="wrap">
-            <button class="copec-collapse-toggle copec-topic-toggle" type="button" data-collapse="topic"
-              aria-expanded="true" aria-controls="conteudo-ciclo" hidden
-              data-collapse-context="tópico 3.3 — Guarda do processo"
-              aria-label="Recolher tópico 3.3 — Guarda do processo">
-              <span class="collapse-label">Recolher tópico</span>
-              <span class="collapse-icon" aria-hidden="true">−</span>
-            </button>
-            <div class="chapter-heading">
+            <div class="copec-topic-content org-frame" id="conteudo-estrutura"><div class="proposal-command"><span>Coordenação, integração e supervisão</span><h3>Chefia e Vice-Chefia</h3></div><ul class="proposal-org"><li>Projeto Integrado</li><li>Análise Multicritério</li><li>Contratos · Comercial</li><li>Contratos · Financeiro</li><li>Logística Integrada</li><li>Offset</li><li>Administração e Apoio</li><li>Gestão de Riscos</li></ul><p class="proposal-note">Estudo preliminar para 2027. O foco é a integração técnica, a coordenação contratual, o apoio especializado e a infraestrutura adequada.</p></div></section><section id="estrutura-2" class="splide__slide page content chapter" data-topic="estrutura" data-label="Áreas funcionais e atribuições" data-number="3.2" data-block="3" aria-label="Áreas funcionais e atribuições" tabindex="-1"><div class="continuation"><p class="folio">3.2 · Estrutura funcional</p><h2>Atribuições das oito áreas funcionais</h2></div><div class="copec-topic-content org-frame" id="conteudo-estrutura-2"><dl class="proposal-functions"><div><dt>Projeto Integrado</dt><dd>Planejamento e articulação</dd></div><div><dt>Análise Multicritério</dt><dd>Avaliação de alternativas</dd></div><div><dt>Contratos · Comercial</dt><dd>Negociação e condições</dd></div><div><dt>Contratos · Financeiro</dt><dd>Análise econômico-financeira</dd></div><div><dt>Logística Integrada</dt><dd>Sustentação e ciclo de vida</dd></div><div><dt>Offset</dt><dd>Compensações</dd></div><div><dt>Administração e Apoio</dt><dd>Suporte às atividades</dd></div><div><dt>Gestão de Riscos</dt><dd>Identificação e monitoramento</dd></div></dl></div></section><section id="ciclo" class="splide__slide page content chapter" data-topic="ciclo" data-label="Guarda do processo" data-number="3.3" data-block="3" aria-label="Guarda do processo" tabindex="-1"><div class="chapter-heading">
               <span class="chapter-number">3.3</span>
               <div>
                 <p class="eyebrow">BLOCO 3 · PROPOSTA 3</p>
@@ -1145,9 +727,7 @@
               <p class="heading-aside">A proposta amplia a atuação para cinco fases e estabelece continuidade entre os
                 estudos, as relações comerciais e financeiras, as compensações, a logística e a prestação de contas.</p>
             </div>
-            <!-- Conteúdo do tópico 3.3: recolhido pelo botão acima; o título permanece visível. -->
-            <div class="copec-topic-content" id="conteudo-ciclo" data-collapse-panel="topic">
-              <div class="copec-custody">
+            <div class="copec-topic-content" id="conteudo-ciclo"><div class="copec-custody">
                 <svg class="icon" aria-hidden="true">
                   <use href="#layers"></use>
                 </svg>
@@ -1156,7 +736,7 @@
                 <small>EM ARTICULAÇÃO
                   COM CHEFIAS E COEx</small>
               </div>
-              <div class="copec-tabs" data-tab-group="fases">
+              </div></section><section id="ciclo-2" class="splide__slide page content chapter" data-topic="ciclo" data-label="Fases da guarda do processo" data-number="3.3" data-block="3" aria-label="Fases da guarda do processo" tabindex="-1"><div class="continuation"><p class="folio">3.3 · Guarda do processo</p><h2>Fases da guarda do processo</h2></div><div class="copec-topic-content" id="conteudo-ciclo-2"><div class="copec-tabs" data-tab-group="fases">
                 <div class="copec-tablist" role="tablist" aria-label="Cinco fases da guarda do processo">
                   <button id="fases-tab-0" role="tab" aria-controls="fases-panel-0" aria-selected="true" tabindex="0">
                     <span>1</span>
@@ -1227,22 +807,7 @@
               <p class="copec-note">A coordenação de riscos, finanças, compensações e logística permanece integrada ao
                 longo
                 das cinco fases.</p>
-            </div>
-          </div>
-        </section>
-        <!-- FIM DO TÓPICO 3.3. -->
-        <!-- INÍCIO DO TÓPICO 3.4 — Marco de transferência. Âncora: #transicao. -->
-        <section id="transicao" data-block="3" data-number="3.4" class="chapter section "
-          data-label="Marco de transferência">
-          <div class="wrap">
-            <button class="copec-collapse-toggle copec-topic-toggle" type="button" data-collapse="topic"
-              aria-expanded="true" aria-controls="conteudo-transicao" hidden
-              data-collapse-context="tópico 3.4 — Marco de transferência"
-              aria-label="Recolher tópico 3.4 — Marco de transferência">
-              <span class="collapse-label">Recolher tópico</span>
-              <span class="collapse-icon" aria-hidden="true">−</span>
-            </button>
-            <div class="chapter-heading">
+            </div></section><section id="transicao" class="splide__slide page content chapter" data-topic="transicao" data-label="Marco de transferência" data-number="3.4" data-block="3" aria-label="Marco de transferência" tabindex="-1"><div class="chapter-heading">
               <span class="chapter-number">3.4</span>
               <div>
                 <p class="eyebrow">BLOCO 3 · PROPOSTA 4</p>
@@ -1252,39 +817,25 @@
                 O
                 marco de transferência exige a conclusão e o ateste formal do Suporte Logístico Inicial.</p>
             </div>
-            <!-- Conteúdo do tópico 3.4: recolhido pelo botão acima; o título permanece visível. -->
-            <div class="copec-topic-content" id="conteudo-transicao" data-collapse-panel="topic">
-              <!-- Cada fase mantém sua lista abaixo do título, em uma coluna própria. -->
-              <div class="copec-contracts">
-                <span>ÂMBITO DE CONDUÇÃO DA COPEC</span>
-                <div class="copec-contract-phases">
-                  <section class="copec-contract-phase" aria-labelledby="phase-preparatoria">
-                    <h3 id="phase-preparatoria">Fase Preparatória</h3>
-                    <ul>
-                      <li>Prospecção/Refinamento</li>
-                      <li>ETP+Riscos+TR</li>
-                      <li>Consulta/Audiência+Pré-qualificação+PMI</li>
-                    </ul>
-                  </section>
-                  <span class="copec-phase-plus" aria-hidden="true">+</span>
-                  <section class="copec-contract-phase" aria-labelledby="phase-externa">
-                    <h3 id="phase-externa">Fase Externa</h3>
-                    <ul>
-                      <li>Seleção</li>
-                      <li>Contratação (SMEM+SLI+Offset+Financeiro)</li>
-                    </ul>
-                  </section>
-                  <span class="copec-phase-plus" aria-hidden="true">+</span>
-                  <section class="copec-contract-phase" aria-labelledby="phase-transicao">
-                    <h3 id="phase-transicao">Transição para as Chefias</h3>
-                    <ul>
-                      <li>Gestão e Fiscalização dos Contratos</li>
-                      <li>Acompanhamento do Ciclo de Vida</li>
-                    </ul>
-                  </section>
-                </div>
+            <div class="copec-topic-content" id="conteudo-transicao"><div class="copec-scope" aria-labelledby="scope-title">
+                <h3 class="diagram-title" id="scope-title">Âmbito de condução da COPEC</h3>
+                <p class="diagram-intro">Da preparação à transição para as Chefias, o acompanhamento conecta a seleção, a contratação e o ciclo de vida do SMEM.</p>
+                <ol class="scope-stages" aria-label="Etapas de condução">
+                <li class="scope-stage">
+                  <div class="scope-medallion" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#document"></use></svg><span>01</span></div>
+                  <div class="scope-stage-copy"><h4 id="phase-preparatoria">Fase Preparatória</h4><ul><li>Prospecção e refinamento</li><li>ETP, riscos e TR</li><li>Consulta/audiência, pré-qualificação e PMI</li></ul></div>
+                </li>
+                <li class="scope-stage">
+                  <div class="scope-medallion" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#exchange"></use></svg><span>02</span></div>
+                  <div class="scope-stage-copy"><h4 id="phase-externa">Fase Externa</h4><ul><li>Seleção</li><li>Contratação: SMEM, SLI, offset e componente financeiro</li></ul></div>
+                </li>
+                <li class="scope-stage">
+                  <div class="scope-medallion" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#shield"></use></svg><span>03</span></div>
+                  <div class="scope-stage-copy"><h4 id="phase-transicao">Transição para as Chefias</h4><ul><li>Gestão e Fiscalização dos Contratos</li><li>Acompanhamento do Ciclo de Vida</li></ul></div>
+                </li>
+                </ol>
               </div>
-              <div class="copec-gate">
+              </div></section><section id="transicao-2" class="splide__slide page content chapter" data-topic="transicao" data-label="Ateste e transferência" data-number="3.4" data-block="3" aria-label="Ateste e transferência" tabindex="-1"><div class="continuation"><p class="folio">3.4 · Marco de transferência</p><h2>Ateste e transferência</h2></div><div class="copec-topic-content" id="conteudo-transicao-2"><div class="copec-gate">
                 <div>
                   <span>ATÉ O MARCO</span>
                   <strong>COPEC</strong>
@@ -1338,7 +889,7 @@
                   </div>
                 </div>
               </div>
-              <div class="copec-subheading">
+              </div></section><section id="transicao-3" class="splide__slide page content chapter" data-topic="transicao" data-label="Acompanhamento com evidências" data-number="3.4" data-block="3" aria-label="Acompanhamento com evidências" tabindex="-1"><div class="continuation"><p class="folio">3.4 · Marco de transferência</p><h2>Acompanhamento com evidências</h2></div><div class="copec-topic-content" id="conteudo-transicao-3"><div class="copec-subheading">
                 <p class="eyebrow">DADOS, INFORMAÇÕES E CONHECIMENTO</p>
                 <h3>Acompanhamento com evidências.</h3>
                 <p>Organizar informações sobre a entrega comercial e o SLI para apoiar decisões e demonstrar resultados.
@@ -1361,206 +912,16 @@
                   <strong>Resultados materializados</strong>
                 </span>
               </div>
-              <p class="copec-note">O Suporte Logístico Inicial define o marco de transferência do SMEM. O núcleo de
-                Suporte
-                Logístico Integrado articula o planejamento e o acompanhamento das entregas logísticas.</p>
-            </div>
-          </div>
-        </section>
-        <!-- FIM DO TÓPICO 3.4. -->
-        <!-- INÍCIO DO TÓPICO 3.5 — Efetivo de 21 militares. Âncora: #pessoal. -->
-        <section id="pessoal" data-block="3" data-number="3.5" class="chapter section "
-          data-label="Efetivo de 21 militares">
-          <div class="wrap">
-            <button class="copec-collapse-toggle copec-topic-toggle" type="button" data-collapse="topic"
-              aria-expanded="true" aria-controls="conteudo-pessoal" hidden
-              data-collapse-context="tópico 3.5 — Efetivo de 21 militares"
-              aria-label="Recolher tópico 3.5 — Efetivo de 21 militares">
-              <span class="collapse-label">Recolher tópico</span>
-              <span class="collapse-icon" aria-hidden="true">−</span>
-            </button>
-            <div class="chapter-heading">
+              <p class="copec-note">O Suporte Logístico Inicial define o marco de transferência do SMEM. A área de Logística Integrada articula o planejamento e o acompanhamento das entregas logísticas.</p>
+            </div></section><section id="pessoal" class="splide__slide page content chapter" data-topic="pessoal" data-label="Efetivo previsto para 2027" data-number="3.5" data-block="3" aria-label="Efetivo previsto para 2027" tabindex="-1"><div class="chapter-heading">
               <span class="chapter-number">3.5</span>
               <div>
                 <p class="eyebrow">BLOCO 3 · PROPOSTA 5</p>
-                <h2>Um corpo de militares fixos<br>para uma capacidade permanente.</h2>
+                <h2>Efetivo previsto para 2027</h2>
               </div>
-              <p class="heading-aside">O efetivo proposto reúne Oficial-General, Oficiais Superiores, Oficiais
-                Subalternos e
-                Praças, distribuídos entre direção, coordenação, núcleos técnicos e apoio, conforme a seguir:</p>
+              <p class="heading-aside">O estudo preliminar prevê ampliar a equipe de quatro para 14 integrantes, mediante o reforço de dez militares.</p>
             </div>
-            <!-- Conteúdo do tópico 3.5: recolhido pelo botão acima; o título permanece visível. -->
-            <div class="copec-topic-content" id="conteudo-pessoal" data-collapse-panel="topic">
-              <div class="copec-staff">
-                <div class="copec-total">
-                  <strong>21</strong>
-                  <span>MILITARES</span>
-                </div>
-                <div>
-                  <strong>1</strong>
-                  <span>Oficial-General</span>
-                </div>
-                <div>
-                  <strong>10</strong>
-                  <span>Oficiais Superiores</span>
-                </div>
-                <div>
-                  <strong>6</strong>
-                  <span>Tenentes</span>
-                </div>
-                <div>
-                  <strong>4</strong>
-                  <span>Praças</span>
-                </div>
-              </div>
-              <p class="copec-source-note">
-                <strong>Alocação por função:</strong> a distribuição dos 21 militares orienta a
-                organização da Comissão e está sujeita à validação institucional do quadro de cargos.
-              </p>
-              <div class="copec-table-scroll" tabindex="0" role="region"
-                aria-label="Matriz de alocação indicativa de pessoal">
-                <table class="copec-table">
-                  <caption>Alocação indicativa por função · para validação</caption>
-                  <thead>
-                    <tr>
-                      <th scope="col">Função / unidade</th>
-                      <th scope="col">Oficial-<br> General</th>
-                      <th scope="col">Oficiais<br> Superiores</th>
-                      <th scope="col">Tenentes</th>
-                      <th scope="col">Praças</th>
-                      <th scope="col">Total</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <th scope="row">Presidência</th>
-                      <td>1</td>
-                      <td>—</td>
-                      <td>—</td>
-                      <td>—</td>
-                      <td>
-                        <strong>1</strong>
-                      </td>
-                    </tr>
-                    <tr>
-                      <th scope="row">Vice-Presidência</th>
-                      <td>—</td>
-                      <td>1</td>
-                      <td>—</td>
-                      <td>—</td>
-                      <td>
-                        <strong>1</strong>
-                      </td>
-                    </tr>
-                    <tr>
-                      <th scope="row">Coordenação e Integração</th>
-                      <td>—</td>
-                      <td>2</td>
-                      <td>1</td>
-                      <td>—</td>
-                      <td>
-                        <strong>3</strong>
-                      </td>
-                    </tr>
-                    <tr>
-                      <th scope="row">Planejamento e Riscos</th>
-                      <td>—</td>
-                      <td>2</td>
-                      <td>1</td>
-                      <td>—</td>
-                      <td>
-                        <strong>3</strong>
-                      </td>
-                    </tr>
-                    <tr>
-                      <th scope="row">Orçamentário e Financeiro</th>
-                      <td>—</td>
-                      <td>1</td>
-                      <td>1</td>
-                      <td>—</td>
-                      <td>
-                        <strong>2</strong>
-                      </td>
-                    </tr>
-                    <tr>
-                      <th scope="row">Suporte Logístico Integrado</th>
-                      <td>—</td>
-                      <td>1</td>
-                      <td>1</td>
-                      <td>—</td>
-                      <td>
-                        <strong>2</strong>
-                      </td>
-                    </tr>
-                    <tr>
-                      <th scope="row">Offset e Precificação</th>
-                      <td>—</td>
-                      <td>1</td>
-                      <td>1</td>
-                      <td>—</td>
-                      <td>
-                        <strong>2</strong>
-                      </td>
-                    </tr>
-                    <tr>
-                      <th scope="row">Acompanhamento e Controle</th>
-                      <td>—</td>
-                      <td>1</td>
-                      <td>1</td>
-                      <td>1</td>
-                      <td>
-                        <strong>3</strong>
-                      </td>
-                    </tr>
-                    <tr>
-                      <th scope="row">Administrativa e Apoio</th>
-                      <td>—</td>
-                      <td>1</td>
-                      <td>—</td>
-                      <td>3</td>
-                      <td>
-                        <strong>4</strong>
-                      </td>
-                    </tr>
-                  </tbody>
-                  <tfoot>
-                    <tr>
-                      <th scope="row">Efetivo total proposto</th>
-                      <td>1</td>
-                      <td>10</td>
-                      <td>6</td>
-                      <td>4</td>
-                      <td>21</td>
-                    </tr>
-                  </tfoot>
-                </table>
-              </div>
-              <div class="copec-callout">
-                <svg class="icon" aria-hidden="true">
-                  <use href="#nodes"></use>
-                </svg>
-                <div>
-                  <strong>Alocar especialistas e assegurar capacitação permanente.</strong>
-                  <p>O efetivo, as instalações e o desenvolvimento profissional precisam acompanhar o escopo atribuído à
-                    Comissão.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-        <!-- FIM DO TÓPICO 3.5. -->
-        <!-- INÍCIO DO TÓPICO 3.6 — Formalização e instalações. Âncora: #normas. -->
-        <section id="normas" data-block="3" data-number="3.6" class="chapter section tinted"
-          data-label="Formalização e instalações">
-          <div class="wrap">
-            <button class="copec-collapse-toggle copec-topic-toggle" type="button" data-collapse="topic"
-              aria-expanded="true" aria-controls="conteudo-normas" hidden
-              data-collapse-context="tópico 3.6 — Formalização e instalações"
-              aria-label="Recolher tópico 3.6 — Formalização e instalações">
-              <span class="collapse-label">Recolher tópico</span>
-              <span class="collapse-icon" aria-hidden="true">−</span>
-            </button>
-            <div class="chapter-heading">
+            <div class="copec-topic-content" id="conteudo-pessoal"><dl class="proposal-metrics"><div><dt>Integrantes atuais</dt><dd>4</dd></div><div><dt>Reforços propostos</dt><dd>10</dd></div><div><dt>Total previsto</dt><dd>14</dd></div></dl><div class="proposal-current"><h3>Integrantes atuais</h3><ul class="proposal-names"><li>Gen Cordeiro</li><li>Cel Lauria</li><li>Cel Brito</li><li>Maj Jennifer</li></ul></div><p class="proposal-note">O reforço depende da confirmação das designações, movimentações e disponibilidades.</p></div></section><section id="pessoal-2" class="splide__slide page content chapter" data-topic="pessoal" data-label="Reforço de efetivo proposto" data-number="3.5" data-block="3" aria-label="Reforço de efetivo proposto" tabindex="-1"><div class="continuation"><p class="folio">3.5 · Efetivo previsto para 2027</p><h2>Reforço de efetivo proposto para 2027</h2></div><div class="copec-topic-content" id="conteudo-pessoal-2"><div class="copec-table-scroll" tabindex="0" role="region" aria-label="Quadro de reforço proposto"><table class="copec-table proposal-roster"><thead><tr><th scope="col">Militar / função</th><th scope="col">Origem</th><th scope="col">Observação</th></tr></thead><tbody><tr><th scope="row">TC Alsu</th><td>DF</td><td>À disposição</td></tr><tr><th scope="row">Maj Laerte</th><td>DF</td><td>À disposição</td></tr><tr><th scope="row">Cap Tiago Jonata</th><td>DF</td><td>À disposição</td></tr><tr><th scope="row">Maj Fontenelle</th><td>CMat</td><td>Transferência interna</td></tr><tr><th scope="row">Cel Andrade</th><td>COEx</td><td>Transferência interna</td></tr><tr><th scope="row">Asp OTT – Direito</th><td>11ª RM</td><td>Especialidade</td></tr><tr><th scope="row">Asp OTT – Contabilidade</th><td>11ª RM</td><td>Especialidade</td></tr><tr><th scope="row">Sgt STT – Administração</th><td>11ª RM</td><td>Especialidade</td></tr><tr><th scope="row">PTTC (1)</th><td>Não indicada</td><td>Jan/2027</td></tr><tr><th scope="row">PTTC (2)</th><td>Não indicada</td><td>Jan/2027</td></tr></tbody></table></div><p class="proposal-note">Quadro preliminar de dez reforços, sujeito à confirmação de designação, movimentação e disponibilidade do efetivo.</p></div></section><section id="normas" class="splide__slide page content chapter" data-topic="normas" data-label="Formalização e instalações" data-number="3.6" data-block="3" aria-label="Formalização e instalações" tabindex="-1"><div class="chapter-heading">
               <span class="chapter-number">3.6</span>
               <div>
                 <p class="eyebrow">BLOCO 3 · FORMALIZAÇÃO E INSTALAÇÕES</p>
@@ -1570,31 +931,13 @@
                 Obtenções
                 Complexas, cuja revisão está entre os trabalhos da AAC.</p>
             </div>
-            <!-- Conteúdo do tópico 3.6: recolhido pelo botão acima; o título permanece visível. -->
-            <div class="copec-topic-content" id="conteudo-normas" data-collapse-panel="topic">
-              <ol class="copec-flow">
-                <li>
-                  <span>1 · EM ANDAMENTO</span>
-                  <h3>Revisão das IR</h3>
-                  <p>Aproveitar os trabalhos de aperfeiçoamento das Instruções Reguladoras de Obtenções Complexas.</p>
-                </li>
-                <li>
-                  <span>2 · PROPOSTA</span>
-                  <h3>Criação e atribuições</h3>
-                  <p>Inserir capítulo ou seção formal que discipline a Comissão, suas competências e suas relações
-                    institucionais.</p>
-                </li>
-                <li>
-                  <span>3 · RESULTADO PRETENDIDO</span>
-                  <h3>Procedimentos comuns</h3>
-                  <p>Padronizar a atuação no Exército e dar continuidade aos registros e ao conhecimento acumulado.</p>
-                </li>
-              </ol>
-              <div class="copec-regulation">
+            <div class="copec-topic-content" id="conteudo-normas"><ol class="regulation-flow" id="etapas-formalizacao" aria-label="Etapas para formalizar e padronizar a atuação"><li class="regulation-step"><span class="diagram-kicker">1 · EM ANDAMENTO</span><h3>Revisão das IR</h3><p>Aproveitar os trabalhos de aperfeiçoamento das Instruções Reguladoras de Obtenções Complexas.</p></li><li class="regulation-step"><span class="diagram-kicker">2 · PROPOSTA</span><h3>Criação e atribuições</h3><p>Inserir capítulo ou seção formal que discipline a Comissão, suas competências e suas relações
+                    institucionais.</p></li><li class="regulation-step"><span class="diagram-kicker">3 · RESULTADO PRETENDIDO</span><h3>Procedimentos comuns</h3><p>Padronizar a atuação no Exército e dar continuidade aos registros e ao conhecimento acumulado.</p></li></ol>
+              </div></section><section id="normas-2" class="splide__slide page content chapter" data-topic="normas" data-label="Atribuições a formalizar" data-number="3.6" data-block="3" aria-label="Atribuições a formalizar" tabindex="-1"><div class="continuation"><p class="folio">3.6 · Formalização e instalações</p><h2>Atribuições a formalizar</h2></div><div class="copec-topic-content" id="conteudo-normas-2"><div class="copec-regulation">
                 <h3>O ato de criação deverá tornar claros:</h3>
                 <ul>
                   <li>O vínculo ao Comandante Logístico e a autoridade executiva da Comissão.</li>
-                  <li>As atribuições da direção, das divisões e dos núcleos.</li>
+                  <li>As atribuições da Chefia, da Vice-Chefia e das oito áreas funcionais.</li>
                   <li>A articulação com o COEx, as Chefias e os demais órgãos envolvidos.</li>
                   <li>A guarda do processo, a fiscalização e o marco formal de transferência.</li>
                   <li>O efetivo, a capacitação e as condições de funcionamento.</li>
@@ -1603,77 +946,16 @@
               <p class="copec-note">A institucionalização da COPEC exige a aprovação do ato de criação e a definição
                 formal de
                 suas competências e relações com os demais órgãos.</p>
-              <aside class="copec-facilities" id="instalacoes" aria-labelledby="facilities-title">
-                <a class="copec-facilities-heading"
-                  href="https://docs.google.com/presentation/d/1JkycKErojcts4LJ19PaiWy_4QvDioydy/edit?usp=drive_link&amp;ouid=106855572852831009018&amp;rtpof=true&amp;sd=true"
-                  target="_blank" rel="noopener noreferrer">
-                  <span class="eyebrow">INSTALAÇÕES PROPOSTAS · BLOCO H · 4º
-                    PISO</span>
-                  <h3 id="facilities-title">Novos desafios, novas instalações...</h3>
-                  <span class="facilities-action">Conheça a
-                    proposta de instalações <span aria-hidden="true">↗</span>
-                  </span>
-                </a>
-                <a class="copec-facilities-photo"
-                  href="https://docs.google.com/presentation/d/1JkycKErojcts4LJ19PaiWy_4QvDioydy/edit?usp=drive_link&amp;ouid=106855572852831009018&amp;rtpof=true&amp;sd=true"
-                  target="_blank" rel="noopener noreferrer"
-                  aria-label="Abrir apresentação da proposta de instalações da COPEC">
-                  <img class="copec-photo copec-photo--natural" src="assets/instalacoes-bloco-h.jpeg"
-                    alt="Primeira vista das instalações propostas para a COPEC no Bloco H, 4º piso" width="3894"
-                    height="2192" loading="lazy" decoding="async">
-                  <img class="copec-photo copec-photo--natural" src="assets/instalacoes-bloco-h-1.jpeg"
-                    alt="Segunda vista das instalações propostas para a COPEC no Bloco H, 4º piso" width="3897"
-                    height="2194" loading="lazy" decoding="async">
-                </a>
-              </aside>
-            </div>
-          </div>
-        </section>
-        <!-- FIM DO TÓPICO 3.6. -->
-      </div>
-      <!-- FIM DO BLOCO 3 — PROPOSTAS DA COPEC. -->
-    </div>
-    <div class="copec-block-group" id="grupo-bloco-4">
-      <!-- BLOCO 4 — RESULTADOS: cabeçalho e índice dos tópicos. -->
-      <div class="copec-block-divider" id="bloco-4" data-block="4" role="region" aria-labelledby="bloco-4-titulo">
-        <div class="wrap">
-          <div class="copec-block-heading">
-            <span class="copec-block-number">BLOCO <strong>4</strong>
-            </span>
-            <div>
-              <h2 id="bloco-4-titulo">RESULTADOS</h2>
+              </div></section><section id="normas-3" class="splide__slide page content chapter" data-topic="normas" data-label="Instalações propostas" data-number="3.6" data-block="3" aria-label="Instalações propostas" tabindex="-1"><div class="continuation"><p class="folio">3.6 · Formalização e instalações</p><h2>Projeto de ocupação do espaço</h2></div><div class="copec-topic-content" id="conteudo-normas-3"><article id="instalacoes" class="proposal-space"><div><h3 id="facilities-title">Sala principal do antigo espaço da Caixa Econômica Federal</h3><p>Bloco H do QGEx · Área de referência de <strong>150 m²</strong>.</p><dl class="proposal-metrics"><div><dt>Postos no salão integrado</dt><dd>16</dd></div><div><dt>Salas de reunião flexíveis</dt><dd>3</dd></div><div><dt>Salas de chefia</dt><dd>2</dd></div><div><dt>Sala de apoio</dt><dd>1</dd></div></dl></div><figure><img src="assets/sala-bloco-h-2027.jpg" alt="Vista da sala principal do antigo espaço da Caixa no Bloco H"><figcaption>Imagem do local apresentada no estudo preliminar.</figcaption></figure></article><p class="proposal-note">A implantação é conceitual. As medidas e a viabilidade física dependem de levantamento técnico. <a href="https://docs.google.com/presentation/d/1JkycKErojcts4LJ19PaiWy_4QvDioydy/edit?usp=drive_link&amp;ouid=106855572852831009018&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Consultar a apresentação das instalações</a></p></div></section><section id="bloco-4" class="splide__slide page divider" data-topic="bloco-4" data-label="Resultados" data-number="Bloco 4" data-block="4" aria-label="Resultados" tabindex="-1"><div class="divider-photo" style="--photo:url(assets/centauro.jpg)" aria-hidden="true"></div><div class="divider-copy"><div class="folio">Bloco 04 / 04</div><h2 id="bloco-4-titulo">Resultados</h2>
               <p>Os efeitos esperados para o COLOG e a capacidade a alcançar.</p>
-            </div>
-            <button class="copec-collapse-toggle copec-block-toggle" type="button" data-collapse="block"
-              aria-expanded="true" aria-controls="conteudo-bloco-4" hidden data-collapse-context="bloco 4 — Resultados"
-              aria-label="Recolher bloco 4 — Resultados">
-              <span class="collapse-label">Recolher bloco</span>
-              <span class="collapse-icon" aria-hidden="true">−</span>
-            </button>
-          </div>
-          <nav class="copec-block-topics" aria-label="Tópicos do Bloco 4">
+            <nav class="copec-block-topics" aria-label="Tópicos do Bloco 4">
             <a href="#impacto">
               <span>4.1</span>Impacto
               estratégico</a>
             <a href="#estado-final">
               <span>4.2</span>Estado final desejado</a>
           </nav>
-        </div>
-      </div>
-      <!-- INÍCIO DO CONTEÚDO DO BLOCO 4: tópicos 4.1 a 4.2. -->
-      <div class="copec-block-content" id="conteudo-bloco-4" data-collapse-panel="block">
-        <!-- INÍCIO DO TÓPICO 4.1 — Impacto estratégico. Âncora: #impacto. -->
-        <section id="impacto" data-block="4" data-number="4.1" class="chapter section "
-          data-label="Impacto estratégico">
-          <div class="wrap">
-            <button class="copec-collapse-toggle copec-topic-toggle" type="button" data-collapse="topic"
-              aria-expanded="true" aria-controls="conteudo-impacto" hidden
-              data-collapse-context="tópico 4.1 — Impacto estratégico"
-              aria-label="Recolher tópico 4.1 — Impacto estratégico">
-              <span class="collapse-label">Recolher tópico</span>
-              <span class="collapse-icon" aria-hidden="true">−</span>
-            </button>
-            <div class="chapter-heading">
+        </div></section><section id="impacto" class="splide__slide page content chapter" data-topic="impacto" data-label="Impacto estratégico" data-number="4.1" data-block="4" aria-label="Impacto estratégico" tabindex="-1"><div class="chapter-heading">
               <span class="chapter-number">4.1</span>
               <div>
                 <p class="eyebrow">BLOCO 4 · RESULTADOS ESPERADOS</p>
@@ -1682,9 +964,7 @@
               <p class="heading-aside">A estrutura especializada busca melhorar a instrução dos processos, fortalecer a
                 segurança jurídica dos decisores e reduzir o encargo burocrático complexo sobre as Chefias.</p>
             </div>
-            <!-- Conteúdo do tópico 4.1: recolhido pelo botão acima; o título permanece visível. -->
-            <div class="copec-topic-content" id="conteudo-impacto" data-collapse-panel="topic">
-              <div class="copec-impact">
+            <div class="copec-topic-content" id="conteudo-impacto"><div class="copec-impact">
                 <article>
                   <svg class="icon" aria-hidden="true">
                     <use href="#shield"></use>
@@ -1710,7 +990,7 @@
                   <div class="copec-pills">
                     <span>Gestão do Suprimento</span>
                     <span>Gestão da Manutenção</span>
-                    <span style="color: rgba(0, 128, 0, 0.879)"><strong>Prontidão da Força Terrestre</strong></span>
+                    <span class="text-success"><strong>Prontidão da Força Terrestre</strong></span>
                   </div>
                 </article>
               </div>
@@ -1725,22 +1005,7 @@
                     por si só, não elimina riscos ou a atuação dos órgãos de controle.</p>
                 </div>
               </div>
-            </div>
-          </div>
-        </section>
-        <!-- FIM DO TÓPICO 4.1. -->
-        <!-- INÍCIO DO TÓPICO 4.2 — Estado final desejado. Âncora: #estado-final. -->
-        <section id="estado-final" data-block="4" data-number="4.2" class="chapter section"
-          data-label="Estado final desejado">
-          <div class="wrap">
-            <button class="copec-collapse-toggle copec-topic-toggle" type="button" data-collapse="topic"
-              aria-expanded="true" aria-controls="conteudo-estado-final" hidden
-              data-collapse-context="tópico 4.2 — Estado final desejado"
-              aria-label="Recolher tópico 4.2 — Estado final desejado">
-              <span class="collapse-label">Recolher tópico</span>
-              <span class="collapse-icon" aria-hidden="true">−</span>
-            </button>
-            <div class="chapter-heading">
+            </div></section><section id="estado-final" class="splide__slide page content chapter" data-topic="estado-final" data-label="Estado final desejado" data-number="4.2" data-block="4" aria-label="Estado final desejado" tabindex="-1"><div class="chapter-heading">
               <span class="chapter-number">4.2</span>
               <div>
                 <p class="eyebrow">BLOCO 4 · ESTADO FINAL DESEJADO</p>
@@ -1749,9 +1014,7 @@
               <p class="heading-aside">A proposta converge para sustentabilidade institucional e financeira, domínio do
                 ciclo de vida e aumento do poder de combate do Exército Brasileiro.</p>
             </div>
-            <!-- Conteúdo do tópico 4.2: recolhido pelo botão acima; o título permanece visível. -->
-            <div class="copec-topic-content" id="conteudo-estado-final" data-collapse-panel="topic">
-              <div class="copec-end-state">
+            <div class="copec-topic-content" id="conteudo-estado-final"><div class="copec-end-state">
                 <article>
                   <span>1</span>
                   <h3>Sustentabilidade<br> institucional</h3>
@@ -1772,27 +1035,59 @@
                   </p>
                 </article>
               </div>
-            </div>
+            </div></section><section id="referencias" class="splide__slide page content" data-topic="referencias" data-label="Siglas e referências" data-number="Consulta" data-block="" aria-label="Siglas e referências" tabindex="-1"><div class="continuation"><p class="folio">Consulta</p><h2 id="referencias-titulo">Siglas e referências</h2></div><div class="reference-grid">
+          <div>
+            <h3>Siglas</h3>
+            <dl>
+              <dt>AAC</dt>
+              <dd>Assessoria de Aquisições Complexas</dd>
+              <dt>COPEC</dt>
+              <dd>Comissão de Obtenções de Produtos Estratégicos Complexos</dd>
+              <dt>COEx</dt>
+              <dd>Centro de Obtenções do Exército</dd>
+              <dt>EPEx</dt>
+              <dd>Escritório de Projetos do Exército</dd>
+              <dt>ETP</dt>
+              <dd>Estudo Técnico Preliminar</dd>
+              <dt>SMEM</dt>
+              <dd>Sistemas e Materiais de Emprego Militar</dd>
+              <dt>SLI</dt>
+              <dd>Suporte Logístico Inicial no marco de transferência. Na estrutura proposta, a área de Logística Integrada cuida da sustentação e do ciclo de vida.</dd>
+              <dt>BIDS</dt>
+              <dd>Base Industrial de Defesa e Segurança</dd>
+              <dt>MCDM</dt>
+              <dd>Tomada de Decisão Multicritério</dd>
+              <dt>IR</dt>
+              <dd>Instruções Reguladoras</dd>
+              <dt>ODS / ODG</dt>
+              <dd>Órgãos de Direção Setorial / Órgão de Direção Geral</dd>
+            </dl>
           </div>
-        </section>
-        <!-- FIM DO TÓPICO 4.2. -->
-      </div>
-      <!-- FIM DO BLOCO 4 — RESULTADOS. -->
-    </div>
-    <!-- CONCLUSÃO — seção independente do tópico 4.2, com âncora própria e separador visual. -->
-    <section id="conclusao" class="copec-conclusion-section section" data-label="Conclusão" data-number="Conclusão"
-      aria-labelledby="conclusao-titulo">
-      <div class="wrap copec-reading-section">
-        <div class="copec-section-header">
-          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>CONCLUSÃO</p>
-          <button class="copec-collapse-toggle copec-section-toggle" type="button" data-collapse="section"
-            data-collapse-label="conclusão" data-collapse-context="conclusão" aria-expanded="true"
-            aria-controls="conteudo-conclusao" aria-label="Recolher conclusão" hidden>
-            <span class="collapse-label">Recolher conclusão</span><span class="collapse-icon"
-              aria-hidden="true">−</span>
-          </button>
+          <div>
+            <h3>Glossário</h3>
+            <p>
+              <strong>Guarda do processo.</strong> Continuidade da condução e da organização dos registros, desde o
+              acolhimento da demanda até a prestação de contas e o encerramento contratual.
+            </p>
+            <p>
+              <strong>Marco de transferência.</strong> Conclusão e ateste formal do Suporte Logístico Inicial como
+              condição para que as Chefias de Material assumam a responsabilidade integral pelo SMEM.
+            </p>
+            <p>
+              <strong>Compensações.</strong> Compromissos de offset integrados à obtenção, com acompanhamento das
+              entregas e comprovação dos resultados.
+            </p>
+            <p>Estrutura funcional proposta. Chefia e Vice-Chefia coordenam, integram e supervisionam oito áreas funcionais.</p>
+          </div>
+          <div class="reference-sources">
+            <h3>Referências do projeto</h3>
+            <ul>
+              <li>Apresentacao_COPEC.pptx · Estudo preliminar para 2027. Estrutura funcional (slide 1), ocupação do espaço (slide 2) e necessidade de pessoal (slide 3).</li><li><a href="assets/INSTRUCOES_ASSUNTO_CRIACAO_COPEC.docx">Instruções sobre a criação da COPEC (Word)</a></li>
+              <li><a href="https://docs.google.com/presentation/d/1JkycKErojcts4LJ19PaiWy_4QvDioydy/edit?usp=drive_link&amp;ouid=106855572852831009018&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Apresentação das instalações propostas no Bloco H</a></li>
+            </ul>
+          </div>
         </div>
-        <h2 class="copec-reading-title" id="conclusao-titulo">Construir bases sólidas hoje para um futuro sem surpresas.
+      </section><section id="conclusao" class="splide__slide page closing" data-topic="conclusao" data-label="Conclusão" data-number="Conclusão" data-block="" aria-label="Conclusão" tabindex="-1"><header class="bookend"><img src="assets/colog.png" alt="Brasão do COLOG" draggable="false"><div><strong>Comando Logístico</strong><span>Assessoria de Aquisições Complexas · AAC</span></div><img src="assets/aac.png" alt="Símbolo da AAC" draggable="false"></header><div class="closing-copy"><p class="folio">Conclusão</p><h2 class="copec-reading-title" id="conclusao-titulo">Construir bases sólidas hoje para um futuro sem surpresas.
         </h2>
         <div class="copec-section-content copec-final" id="conteudo-conclusao" data-collapse-panel="section">
           <p>Os cenários futuros convergem para o incremento do emprego de SMEM ao longo do mundo. A crescente
@@ -1821,98 +1116,12 @@
               <svg class="icon knowledge-cycle-icon" role="img" aria-label="Ciclo contínuo de conhecimento">
                 <use href="#cycle"></use>
               </svg>
-              <img class="knowledge-aac" src="assets/aac.png" alt="Assessoria de Aquisições Complexas — AAC"
-                width="1254" height="1254" loading="lazy">
+              <img class="knowledge-aac" src="assets/aac.png" alt="Assessoria de Aquisições Complexas — AAC" width="1254" height="1254" loading="lazy" draggable="false">
             </div>
           </div>
         </div>
-      </div>
-    </section>
-    <!-- SIGLAS/REFERÊNCIAS — consulta independente dos blocos e tópicos. -->
-    <section class="reference-section section wrap" id="referencias" data-label="Siglas/Referências" data-number="Consulta" aria-labelledby="referencias-titulo">
-      <details>
-        <summary id="referencias-titulo">Siglas/Referências <span aria-hidden="true">+</span>
-        </summary>
-        <div class="reference-grid">
-          <div>
-            <h3>Siglas</h3>
-            <dl>
-              <dt>AAC</dt>
-              <dd>Assessoria de Aquisições Complexas</dd>
-              <dt>COPEC</dt>
-              <dd>Comissão de Obtenção de Produtos Estratégicos Complexos</dd>
-              <dt>COEx</dt>
-              <dd>Centro de Obtenções do Exército</dd>
-              <dt>EPEx</dt>
-              <dd>Escritório de Projetos do Exército</dd>
-              <dt>ETP</dt>
-              <dd>Estudo Técnico Preliminar</dd>
-              <dt>SMEM</dt>
-              <dd>Sistemas e Materiais de Emprego Militar</dd>
-              <dt>SLI</dt>
-              <dd>Suporte Logístico Inicial, no marco de transferência; Suporte Logístico Integrado, na denominação do
-                núcleo proposto</dd>
-              <dt>BIDS</dt>
-              <dd>Base Industrial de Defesa e Segurança</dd>
-              <dt>MCDM</dt>
-              <dd>Tomada de Decisão Multicritério</dd>
-              <dt>IR</dt>
-              <dd>Instruções Reguladoras</dd>
-              <dt>ODS / ODG</dt>
-              <dd>Órgãos de Direção Setorial / Órgão de Direção Geral</dd>
-            </dl>
-          </div>
-          <div>
-            <h3>Glossário</h3>
-            <p>
-              <strong>Guarda do processo.</strong> Continuidade da condução e da organização dos registros, desde o
-              acolhimento da demanda até a prestação de contas e o encerramento contratual.
-            </p>
-            <p>
-              <strong>Marco de transferência.</strong> Conclusão e ateste formal do Suporte Logístico Inicial como
-              condição para que as Chefias de Material assumam a responsabilidade integral pelo SMEM.
-            </p>
-            <p>
-              <strong>Compensações.</strong> Compromissos de offset integrados à obtenção, com acompanhamento das
-              entregas e comprovação dos resultados.
-            </p>
-            <p>
-              <strong>Estrutura por demanda.</strong> Direção permanente e mobilização dos núcleos técnicos conforme as
-              necessidades de cada obtenção.
-            </p>
-          </div>
-          <div class="reference-sources">
-            <h3>Referências do projeto</h3>
-            <ul>
-              <li><a href="assets/INSTRUCOES_ASSUNTO_CRIACAO_COPEC.docx">Instruções sobre a criação da COPEC (Word)</a></li>
-              <li><a href="https://docs.google.com/presentation/d/1JkycKErojcts4LJ19PaiWy_4QvDioydy/edit?usp=drive_link&amp;ouid=106855572852831009018&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Apresentação das instalações propostas no Bloco H</a></li>
-            </ul>
-          </div>
-        </div>
-      </details>
-    </section>
-  </main>
-  <footer class="footer">
-    <div class="wrap">
-      <div class="footer-heading">
-        <a href="#inicio" class="identity">
-          <img class="footer-emblem" src="assets/colog.png" alt="COLOG" width="208" height="243">
-          <span>COMANDO LOGÍSTICO<small>ASSESSORIA DE AQUISIÇÕES
-              COMPLEXAS</small>
-          </span>
-        </a>
-        <a href="#inicio" class="quiet-link">Voltar ao início ↑</a>
-      </div>
-      <div class="footer-meta">
-        <span>Adquirindo o futuro!</span>
-        <span>Cel Brito · <a href="tel:+556120355569">(61)
-            2035-5569</a>
-        </span>
-        <span>Última atualização: 4 de novembro de 2026 · Versão 3</span>
-      </div>
-    </div>
-  </footer>
-  <dialog id="search-dialog" class="search-dialog" aria-labelledby="search-title">
+      <a href="#inicio" class="back-start">Voltar ao início ↑</a></div></section></div></div></main>
+  <footer class="deck-footer"><a class="foot-brand" href="#inicio" title="Comando Logístico · Assessoria de Aquisições Complexas">COLOG <span>/</span> AAC</a><div class="foot-topic"><span id="page-context"></span></div><nav class="page-controls" aria-label="Controles da apresentação"><button id="search-open" aria-label="Buscar assunto" title="Buscar assunto (/)"><svg class="icon"><use href="#search"></use></svg></button><button id="prev" aria-label="Tela anterior" title="Tela anterior">←</button><output id="counter" aria-live="off"></output><button id="next" aria-label="Próxima tela" title="Próxima tela">→</button></nav><div class="meter" aria-hidden="true"><span></span></div></footer><dialog id="search-dialog" class="search-dialog" aria-labelledby="search-title">
     <div>
       <h2 id="search-title">Qual assunto você procura?</h2>
       <button id="search-close" class="icon-button" aria-label="Fechar busca">×</button>

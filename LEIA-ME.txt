@@ -1,323 +1,35 @@
-SITE COPEC · VERSÃO 3
-Manual de uso, manutenção e recriação
-Revisão de 4 de novembro de 2026 · PROMPT_MOD_4
+SITE COPEC · VERSÃO 5
+Apresentação institucional · 26 de novembro de 2026
 
-01 · Abertura e finalidade
-02 · Percurso de leitura
-03 · Padrões de layout e tipografia
-04 · Diagramas, cartões e fotografias
-05 · Estrutura do HTML
-06 · Organização do CSS
-07 · Navegação e JavaScript
-08 · Materiais e referências
-09 · Conferência e publicação
-10 · Prompt para recriar o site
+ABERTURA
+Extraia a pasta inteira e abra index.html no navegador. Mantenha assets e vendor ao lado de index.html, styles.css, presentation.css e app.js. A apresentação funciona offline. O link externo da apresentação das instalações requer internet e acesso ao arquivo no Google Drive.
 
-01 · ABERTURA E FINALIDADE
+NAVEGAÇÃO
+Use as setas do rodapé, as teclas ← e → ou deslize o dedo na horizontal. Home vai para a abertura e End vai para a conclusão. Em janelas menores, role verticalmente dentro da tela para ler o restante do conteúdo. O contador indica a tela atual e o total de telas.
 
-Abra index.html mantendo ao lado styles.css, app.js e a pasta assets.
-O site apresenta a proposta de criação da Comissão de Obtenção de Produtos
-Estratégicos Complexos a partir da experiência da AAC. Os termos “proposta”,
-“indicativa” e “sujeita à validação” identificam o caráter institucional do
-material e devem acompanhar os respectivos dados.
+Aproxime o ponteiro da borda esquerda para abrir o índice. Afaste-o do menu para fechá-lo. Por toque ou teclado, acione o botão de menu na borda. Selecione um destino, pressione Esc ou use Fechar menu. A lupa do rodapé e o atalho / abrem a busca em todas as telas. Dentro de um grupo de abas, as setas alternam o painel apresentado.
 
-O conteúdo e os controles funcionam localmente. A apresentação das instalações
-é externa e depende do acesso ao arquivo no Google Drive. O BAT da pasta é o
-utilitário local de publicação para Windows.
+PERCURSO
+  1–2   Introdução e evolução institucional
+  3–7   Bloco 1 · Diagnóstico
+  8–14  Bloco 2 · Base técnica
+ 15–28  Bloco 3 · Propostas da COPEC
+ 29–31  Bloco 4 · Resultados
+ 32     Siglas e referências
+ 33     Conclusão
 
-02 · PERCURSO DE LEITURA
+DADOS DO ESTUDO PRELIMINAR PARA 2027
+A apresentação Apresentacao_COPEC.pptx é a fonte para o efetivo atual do tópico 2.1 e para as propostas dos tópicos 3.2, 3.5 e 3.6. A estrutura reúne Chefia, Vice-Chefia e oito áreas funcionais. O estudo prevê 14 integrantes (quatro atuais e dez reforços). A sala do Bloco H tem área de referência de 150 m², com 16 postos integrados, três salas de reunião flexíveis, duas salas de chefia e uma de apoio. A designação do pessoal e a implantação dependem de confirmação. A tela 28 reproduz a fotografia do local apresentada no estudo.
 
-INTRODUÇÃO                                      #inicio
+MANUTENÇÃO
+index.html contém os textos, as âncoras e a ordem das telas. O atributo data-topic vincula cada continuação ao seu tópico no índice. styles.css conserva a base visual dos componentes da V4. presentation.css define a composição horizontal, o cabeçalho, o rodapé e o comportamento responsivo. app.js controla a navegação, o menu, a busca e as interações. A pasta vendor contém a distribuição local do Splide 4.1.4 e sua licença MIT. A pasta assets reúne os arquivos do projeto.
 
-BLOCO 1 · DIAGNÓSTICO                         #bloco-1
-  1.1 Diagnóstico histórico                    #historico
-  1.2 Limites do modelo                        #limites
+A introdução e a conclusão trazem o cabeçalho institucional com fundo preto, texto branco e os dois brasões. O menu lateral termina com CONCLUSÃO, a mensagem “Adquirindo o futuro!”, os dados de contato e o botão Imprimir. A apresentação acompanha automaticamente a preferência de movimento reduzido do sistema. A impressão inclui as telas na ordem da apresentação, com os detalhes expandidos.
 
-BLOCO 2 · BASE TÉCNICA                        #bloco-2
-  2.1 A AAC como embrião                       #aac
-  2.2 Capacitação científica                   #capacitacao
-  2.3 Articulação e COPAC                      #referencia
+PUBLICAÇÃO NO GITHUB PELO WINDOWS
+1. Na pasta que contém index.html, execute ATUALIZAR_AAC_COPEC_GITHUB.bat. O atualizador procura o Git e o Git Credential Manager no PATH, nos locais usuais do Git for Windows, no GitHub Desktop e no ambiente do Codex. A janela mostra o caminho selecionado.
+2. Informe o título da atualização, a descrição e a branch. Enter aceita os valores sugeridos. O destino configurado é https://github.com/britointeb/aac-tema-copec e a branch sugerida é main. Se o GitHub solicitar autenticação, use a conta britointeb.
+3. Confira a lista de inclusões, alterações e exclusões. A publicação espelha a pasta local na raiz da branch. Arquivos já existentes na branch e ausentes na pasta aparecem como exclusões. O BAT, a pasta .git e os metadados desktop.ini e Thumbs.db ficam fora da publicação.
+4. Digite PUBLICAR para confirmar ou pressione Enter para cancelar. O BAT compara o commit enviado com o registrado no GitHub e mostra a confirmação. As cópias de trabalho e o backup de um histórico anterior ficam em %LOCALAPPDATA%\AAC-COPEC\Publicacoes.
 
-BLOCO 3 · PROPOSTAS DA COPEC                  #bloco-3
-  3.1 Identidade da COPEC                      #identidade
-  3.2 Estrutura e núcleos                      #estrutura
-  3.3 Guarda do processo                       #ciclo
-  3.4 Marco de transferência                   #transicao
-  3.5 Efetivo de 21 militares                  #pessoal
-  3.6 Formalização e instalações               #normas
-
-BLOCO 4 · RESULTADOS                          #bloco-4
-  4.1 Impacto estratégico                      #impacto
-  4.2 Estado final desejado                    #estado-final
-
-CONCLUSÃO                                      #conclusao
-SIGLAS/REFERÊNCIAS                             #referencias
-
-No bloco 3, as cinco propostas correspondem aos tópicos 3.1 a 3.5. O tópico
-3.6 complementa o bloco com formalização e instalações. O menu, os índices
-dos blocos e a busca usam as mesmas âncoras.
-
-03 · PADRÕES DE LAYOUT E TIPOGRAFIA
-
-Introdução e conclusão têm rótulo alinhado à esquerda, ponto dourado, título
-escuro e controle de recolhimento no alto à direita. Ao recolher, o título e
-o rótulo continuam visíveis. O texto de abertura e o da conclusão ocupam seus
-painéis próprios. A conclusão termina com as cinco etapas do ciclo de
-conhecimento, o ícone de continuidade e o emblema da AAC.
-
-Na barra lateral, INTRODUÇÃO, CONCLUSÃO e SIGLAS/REFERÊNCIAS usam a mesma
-classe de apresentação dos títulos dos quatro blocos. No estado normal,
-todos usam o dourado escuro #715a20. A seção ativa usa fundo escuro, texto
-branco e indicador dourado. No computador, a barra pode ser recolhida. Em
-telas de até 1100px, o menu abre sobre o conteúdo e fecha ao escolher o destino.
-
-Parágrafos têm no mínimo 14px em tela e impressão. A escala maior dos títulos,
-dos textos de abertura e do banner é preservada. Listas, células de leitura
-e definições acompanham a escala do corpo. Rótulos de interface, controles,
-legendas e números de etapas têm tamanhos próprios. Texto corrido e listas
-de prosa são justificados entre palavras. Rótulos de seção ficam à esquerda.
-A identificação institucional e os rótulos dos diagramas seguem os alinhamentos
-próprios de cada componente.
-
-Cada bloco começa com número, título, descrição, índice de tópicos e botão.
-Cada tópico tem número no formato bloco.tópico, título, texto de apoio e painel
-recolhível. Em telas estreitas, as colunas de textos e cartões se adaptam à
-largura. A matriz de pessoal permite rolagem horizontal dentro da tabela.
-
-04 · DIAGRAMAS, CARTÕES E FOTOGRAFIAS
-
-• Evolução institucional. Preserve os quatro períodos, as entidades de cada
-  etapa, o destaque da AAC atual e o da COPEC proposta. A legenda explica a
-  participação das estruturas do COLOG na aquisição complexa de SMEM.
-• Articulação. Três cartões representam as frentes Interna, Específica e
-  Externa e convergem para a COPEC. A frente interna reúne Cmt Log, Chefias,
-  COEx e ODS / ODG. Foco ou ponteiro destacam a ligação, a ativação fixa a
-  escolha e Escape limpa a seleção. Os emblemas são imagens independentes.
-• Identidade. Os cartões “Situação de partida” e “Evolução proposta” têm
-  bordas superiores de 3px. O primeiro usa dourado-ocre #896627 e o segundo
-  usa o azul institucional #2e607e. Mantenha os nomes, emblemas e listas.
-• Organograma. Comando e Presidência têm destaque próprio e chave laranja
-  “Em Ligação Direta”. A Vice-Presidência, as duas divisões e os cinco núcleos
-  compõem a estrutura proposta. O ato de criação definirá as atribuições.
-• Transferência. O marco é a conclusão e o ateste formal do Suporte Logístico
-  Inicial. O núcleo de Suporte Logístico Integrado tem função distinta. A
-  matriz de pessoal propõe 1 Oficial-General, 10 Oficiais Superiores, 6 Tenentes
-  e 4 Praças. O total é 21 e a distribuição está sujeita à validação.
-• Fotos dos veículos. Use .copec-photo, de largura fluida e proporção 3:2
-  (12 de largura por 8 de altura), com object-fit: contain. Os atributos HTML
-  de dimensão descrevem o arquivo original. Para outra proporção, use
-  --photo-ratio ou a variante .copec-photo--natural conforme o material.
-• Instalações. As duas fotos do Bloco H, 4º piso, mantêm sua proporção natural
-  e ficam lado a lado inclusive no celular e na impressão.
-• Conclusão. Aprender, Aplicar, Analisar, Aperfeiçoar e Reter são textos HTML
-  entre setas SVG. A faixa tem filetes horizontais, ícone e emblema ao fim.
-  As etapas ficam em coluna nas telas de até 700px.
-
-05 · ESTRUTURA DO HTML
-
-index.html contém o texto em português, os símbolos SVG reutilizáveis, a barra
-lateral, as ferramentas do cabeçalho, o conteúdo principal, as referências, o
-rodapé e o diálogo de busca. As imagens têm caminhos relativos e textos
-alternativos. O script é carregado com defer.
-
-Um bloco usa #grupo-bloco-N, #bloco-N e #conteudo-bloco-N. O tópico usa uma
-section.chapter com id estável, data-block, data-number e data-label. Seu
-botão aponta, por aria-controls, para um painel #conteudo-<assunto>.
-aria-expanded e hidden representam o estado. Ao acrescentar um tópico, ajuste
-também o menu e o índice do bloco. #referencias é uma seção independente com
-details/summary, siglas, glossário e links para o material do projeto.
-
-06 · ORGANIZAÇÃO DO CSS
-
-styles.css é a única folha de estilo. Os blocos distinguem regras gerais,
-larguras de tela, impressão, preferência de movimento e animações. Os seletores
-ficam em ordem alfabética dentro de cada grupo compatível. As declarações do
-mesmo seletor ficam juntas sempre que a especificidade e a ordem da cascata
-permitem. Estados de foco, seleção, hover e regras de impressão podem exigir
-blocos separados.
-
-:root concentra cores institucionais, bordas, largura da barra, altura do
-cabeçalho e tipografia. --text-min define um piso de max(14px, .875rem).
-Use esse valor nas variantes compactas dos parágrafos. --nav-heading-color
-controla os títulos do menu, --aac-accent identifica a AAC e --copec-blue
-identifica a COPEC. Antes de alterar um componente, procure seu seletor na
-folha e confira também suas variantes móveis e de impressão.
-
-07 · NAVEGAÇÃO E JAVASCRIPT
-
-app.js associa cada controle ao painel indicado no HTML. São 19 controles
-individuais: 4 blocos, 13 tópicos, introdução e conclusão. O controle geral
-atua nos 17 painéis de blocos e tópicos. Fechar um bloco preserva a escolha
-individual dos tópicos. Ao navegar por uma âncora ou escolher um resultado da
-busca, os painéis necessários são reabertos. Escolher SIGLAS/REFERÊNCIAS no
-menu, na busca ou diretamente por #referencias abre o painel de consulta.
-
-Os grupos de abas usam seleção por mouse, toque e teclado. Setas, Home e End
-alternam o foco e o conteúdo. A lupa e a tecla / abrem a busca. O índice inclui
-siglas, termos do glossário e referências. O menu ativo e a indicação de
-progresso acompanham a rolagem. A pausa de movimento respeita a preferência
-do sistema. O comando de impressão prepara as imagens e abre painéis e detalhes.
-Ao fechar a prévia, o estado anterior é restaurado.
-
-08 · MATERIAIS E REFERÊNCIAS
-
-Mantenha a pasta assets junto aos arquivos do site.
-  Identidade institucional      colog.png, aac.png e copec.png
-  Frentes de articulação        exercito.jpg, copac.jpeg e republica.png
-  Fotografias dos sistemas      lince.jpg, centauro.jpg, atmos.jpg, black-hawk.jpg
-  Fotografias do Bloco H        instalacoes-bloco-h.jpeg e instalacoes-bloco-h-1.jpeg
-  Fonte editorial               INSTRUCOES_ASSUNTO_CRIACAO_COPEC.docx
-
-Siglas/Referências oferece o documento Word local e a mesma apresentação do
-Bloco H usada no tópico 3.6. O símbolo do Exército e o da COPAC são cópias do
-acervo local. O brasão da República é oriundo do Portal Modelo/Interlegis.
-Outras imagens mantidas no acervo podem ser consultadas na pasta assets.
-
-09 · CONFERÊNCIA E PUBLICAÇÃO
-
-Antes de publicar, abra a página em tela larga e estreita. Confira títulos,
-siglas, links, datas e fotos. Compare a borda e o nome de cada cartão de
-identidade, teste a abertura das referências pelo menu e pela busca e confirme
-o tamanho dos parágrafos. Teste os quatro grupos de abas, o recolhimento de
-blocos e tópicos, a pausa de movimento e a impressão com painéis recolhidos.
-
-O repositório é https://github.com/britointeb/aac-tema-copec e a branch padrão
-é main. Para publicar pelo Windows, execute ATUALIZAR_AAC_COPEC_GITHUB.bat na
-pasta desta versão. O utilitário usa Git e Git Credential Manager, identifica o
-autor como Brito <britointeb@gmail.com> e solicita três dados:
-  1. Título do commit. Enter usa o nome da pasta, SITE_COPEC_V3.
-  2. Descrição complementar. Enter usa Brito.
-  3. Branch de destino. Enter usa main.
-
-Confira a lista de inclusões, alterações e remoções. Digitar PUBLICAR envia
-a versão. Enter nessa última pergunta cancela. O BAT prepara uma cópia em
-%LOCALAPPDATA%\AAC-COPEC\Publicacoes e guarda um bundle quando há histórico.
-O conteúdo da pasta determina o estado da branch escolhida. O BAT e a pasta
-.git ficam fora do envio. Uma branch existente recebe um novo commit quando
-há diferenças. Uma branch nova parte do histórico disponível na branch padrão.
-A atualização do GitHub Pages depende do processo de implantação do repositório.
-
-10 · PROMPT PARA RECRIAR O SITE
-
-Copie o trecho entre INÍCIO e FIM. Forneça o acervo de imagens e o documento
-editorial. Ao reproduzir esta revisão, use o conteúdo aprovado da V3.
-
-INÍCIO DO PROMPT
-
-Crie a pasta SITE_COPEC_V3 com uma página estática em português do Brasil.
-Entregue index.html, styles.css, app.js, assets, LEIA-ME.txt e o publicador
-Windows. Use HTML5, CSS e JavaScript nativos com caminhos relativos. A página
-deve abrir localmente. Use UTF-8 e carregue o JavaScript com defer.
-
-Apresente a proposta da COPEC no âmbito do COLOG a partir da experiência da
-AAC. Preserve os fatos, textos, nomes, datas, imagens e ressalvas do material
-fornecido. A alocação proposta de pessoal exige validação. Use os emblemas
-institucionais originais, fotos com alt e ícones SVG decorativos com aria-hidden.
-
-Construa o banner com COLOG e AAC nas laterais. Na abertura, use o título
-“Criação da COPEC”, o nome completo da Comissão, a introdução aprovada, os
-quatro períodos da evolução institucional e os atalhos para os blocos.
-Mantenha 4 blocos e 13 tópicos com os seguintes nomes e destinos:
-INTRODUÇÃO                                      #inicio
-
-BLOCO 1 · DIAGNÓSTICO                         #bloco-1
-  1.1 Diagnóstico histórico                    #historico
-  1.2 Limites do modelo                        #limites
-
-BLOCO 2 · BASE TÉCNICA                        #bloco-2
-  2.1 A AAC como embrião                       #aac
-  2.2 Capacitação científica                   #capacitacao
-  2.3 Articulação e COPAC                      #referencia
-
-BLOCO 3 · PROPOSTAS DA COPEC                  #bloco-3
-  3.1 Identidade da COPEC                      #identidade
-  3.2 Estrutura e núcleos                      #estrutura
-  3.3 Guarda do processo                       #ciclo
-  3.4 Marco de transferência                   #transicao
-  3.5 Efetivo de 21 militares                  #pessoal
-  3.6 Formalização e instalações               #normas
-
-BLOCO 4 · RESULTADOS                          #bloco-4
-  4.1 Impacto estratégico                      #impacto
-  4.2 Estado final desejado                    #estado-final
-
-CONCLUSÃO                                      #conclusao
-SIGLAS/REFERÊNCIAS                             #referencias
-
-Use a hierarquia e os componentes abaixo. As imagens de comparação e os
-diagramas devem ser construídos com textos editáveis e imagens individuais.
-1.1 · Exiba os quatro sistemas, com fotografias em 3:2, a sequência das Chefias atuando
-isoladamente e os três efeitos da fragmentação.
-1.2 · Relacione origem compartimentada, intervenção tardia e ineficiência de esforços.
-Mostre ciclo completo, instalações e especialistas.
-2.1 · Apresente a AAC com 1 Oficial-General e 4 Oficiais Superiores e a observação sobre
-apresentação. Inclua pilares, frentes de trabalho e portfólio em painéis expansíveis.
-2.2 · Apresente as pesquisas de Cel Lauria, Cel Brito e Maj Jennifer sobre decisão
-multicritério, modelagem e riscos.
-2.3 · Mostre a liderança por Oficial-General. Faça três cartões para a articulação
-Interna, Específica e Externa com emblemas, conexões e destino COPEC. Foco e hover
-destacam a frente, clique fixa, Escape desmarca.
-3.1 · Compare AAC e COPEC em cartões retangulares com bordas superiores de 3px,
-dourado-ocre e azul, respectivamente. Preserve os cinco atalhos internos de propostas.
-3.2 · Monte o organograma com Comandante Logístico, Presidência em ligação direta,
-Vice-Presidência, duas divisões e cinco núcleos ativados por demanda. Reproduza os rótulos
-e destaques do original.
-3.3 · Organize em abas demanda e ETP, propostas e finanças, compensações, planejamento
-logístico e prestação de contas.
-3.4 · Use três colunas com as atividades abaixo de cada título. Mostre a conclusão e o
-ateste formal do Suporte Logístico Inicial como marco de transferência, as abas
-antes/depois e as evidências de acompanhamento.
-3.5 · Reproduza a tabela de alocação por função e as notas. O total proposto é 21
-militares, distribuídos entre 1 Oficial-General, 10 Oficiais Superiores, 6 Tenentes e 4
-Praças.
-3.6 · Apresente a revisão das IR, a criação e atribuições e os procedimentos comuns. No
-Bloco H, ligue a chamada e as duas fotos à apresentação de instalações. Mantenha as
-fotografias lado a lado em todas as larguras e na impressão.
-4.1 · Mostre segurança jurídica, rastreabilidade e desoneração das Chefias, com destaque
-para gestão do suprimento, manutenção e prontidão da Força Terrestre.
-4.2 · Conecte sustentabilidade institucional, domínio do ciclo de vida e poder de combate
-à capacidade pretendida.
-
-Preserve a abertura e o encerramento aprovados.
-
-INTRODUÇÃO
-A criação da atual Assessoria de Aquisições Complexas (AAC) foi um avanço doutrinário e
-administrativo na estrutura do Comando Logístico (COLOG), em face da necessidade crescente
-e premente de aperfeiçoamento dos processos de obtenção de prateleira dos Sistemas e
-Materiais de Emprego Militar (SMEM). Porém, o assessoramento técnico precisa evoluir para
-uma estrutura executiva permanente, diretamente ligada ao Comandante Logístico, capaz de
-gerir a complexidade crescente numa seleção e contratação.
-
-CONCLUSÃO
-Construir bases sólidas hoje para um futuro sem surpresas.
-Os cenários futuros convergem para o incremento do emprego de SMEM ao longo do mundo. A
-crescente complexidade que envolve seus processos de aquisição demanda uma estrutura
-dedicada para conectar a necessidade, a obtenção, o apoio logístico e a comprovação dos
-resultados. Não se trata, tão somente, de custo-benefício, mas, sobretudo, de
-custo-efetividade. Deve-se transformar experiência e proficiência em expertise, para que a
-capacidade almejada seja mantida permanentemente.
-
-A conclusão apresenta o texto em toda a largura e termina com a faixa entre
-dois filetes horizontais. A lista Aprender → Aplicar → Analisar → Aperfeiçoar
-→ Reter termina junto ao ícone de continuidade e ao emblema AAC. Posicione a
-seção de Siglas/Referências imediatamente depois, com siglas, glossário e os
-dois links de referência.
-
-Use uma folha de estilo. Garanta parágrafos de pelo menos 14px em todos os
-tamanhos de tela e na impressão. Preserve a escala maior dos títulos. Use o
-mesmo dourado escuro e caixa alta nos nomes dos blocos e nas três entradas
-independentes do menu. Preserve o contraste da seleção. Organize os seletores
-por contexto, em ordem alfabética quando a cascata permitir.
-
-Implemente o menu lateral responsivo, links por âncora, quatro grupos de abas,
-busca local, controles individuais, controle geral restrito aos blocos e
-tópicos, pausa de movimento e impressão com restauração da leitura. Preserve
-acesso por teclado e nomes acessíveis. Use carregamento local para imagens e
-abra a apresentação externa em nova aba.
-
-Entregue o guia com regras gerais, mapa, componentes, arquitetura, materiais,
-verificação, publicação e este prompt. No BAT, fixe o repositório
-britointeb/aac-tema-copec, use título padrão igual ao nome da pasta, descrição
-padrão Brito, branch padrão main e confirmação final PUBLICAR.
-
-FIM DO PROMPT
+Se o BAT informar que o Git está ausente, instale o Git for Windows pelo Terminal com winget install --id Git.Git -e ou use https://gitforwindows.org/. Mantenha o Git Credential Manager habilitado e reabra o BAT. Se a mensagem mencionar apenas o gerenciador de credenciais, confira a instalação com git credential-manager --version e, se necessário, repare-a pelo instalador do Git for Windows.
