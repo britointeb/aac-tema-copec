@@ -7,6 +7,8 @@
   const menuButton = $('#menu-button');
   const backdrop = $('#menu-backdrop');
   const search = $('#search-dialog');
+  const picker = $('#slide-picker');
+  const counter = $('#counter');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   let menuMode = '';
   let pendingTarget = null;
@@ -109,7 +111,8 @@
   function syncPage(index) {
     const page = pages[index];
     pages.forEach((item,i) => { item.inert = i !== index; });
-    $('#counter').textContent = (index + 1)+' / '+pages.length;
+    counter.textContent = (index + 1)+' / '+pages.length;
+    counter.setAttribute('aria-label','Slide '+(index+1)+' de '+pages.length+'. Escolher slide');
     $('#page-context').textContent = [page.dataset.number,page.dataset.label].filter((v,i,a) => a.indexOf(v) === i).join(' · ');
     $('#prev').disabled = index === 0;
     $('#next').disabled = index === pages.length-1;
@@ -138,6 +141,58 @@
   restoreIds();
   syncPage(deck.index);
   showTarget(byHash(location.hash));
+  const pickerNumber = $('#picker-number');
+  const pickerList = $('#picker-list');
+  pickerNumber.max = String(pages.length);
+  function chooseSlide(index) {
+    picker.close();
+    navigate(index);
+  }
+  const options = pages.map((page,index) => {
+    const item = document.createElement('li');
+    const button = document.createElement('button');
+    button.type = 'button';
+    const number = document.createElement('span');
+    number.textContent = String(index+1).padStart(2,'0');
+    const title = page.querySelector('.continuation h2')?.textContent || page.dataset.label;
+    button.append(number,document.createTextNode(title));
+    button.addEventListener('click',() => chooseSlide(index));
+    item.append(button);
+    pickerList.append(item);
+    return button;
+  });
+  counter.addEventListener('click',() => {
+    dismissMenu();
+    options.forEach((button,index) => {
+      if (index === deck.index) button.setAttribute('aria-current','page');
+      else button.removeAttribute('aria-current');
+    });
+    pickerNumber.value = String(deck.index+1);
+    counter.setAttribute('aria-expanded','true');
+    picker.showModal();
+    const current = options[deck.index];
+    current.focus({preventScroll:true});
+    current.scrollIntoView({block:'center',behavior:'instant'});
+  });
+  $('#picker-close').addEventListener('click',() => picker.close());
+  picker.addEventListener('close',() => counter.setAttribute('aria-expanded','false'));
+  picker.addEventListener('click',event => {
+    if (event.target !== picker) return;
+    const box = picker.getBoundingClientRect();
+    if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) picker.close();
+  });
+  $('#picker-form').addEventListener('submit',event => {
+    event.preventDefault();
+    chooseSlide(pickerNumber.valueAsNumber-1);
+  });
+  pickerList.addEventListener('keydown',event => {
+    const index = options.indexOf(event.target);
+    if (index < 0) return;
+    const target = {ArrowUp:index-1,ArrowDown:index+1,Home:0,End:options.length-1};
+    if (!(event.key in target)) return;
+    event.preventDefault();
+    options[Math.max(0,Math.min(target[event.key],options.length-1))].focus();
+  });
   $('#prev').addEventListener('click',() => navigate(deck.index-1));
   $('#next').addEventListener('click',() => navigate(deck.index+1));
   document.addEventListener('click',event => {
@@ -188,7 +243,7 @@
     if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) search.close();
   });
   document.addEventListener('keydown',event => {
-    if (search.open || event.altKey || event.ctrlKey || event.metaKey || event.defaultPrevented) return;
+    if (picker.open || search.open || event.altKey || event.ctrlKey || event.metaKey || event.defaultPrevented) return;
     if (menuMode && event.key === 'Escape') { dismissMenu(true); return; }
     if (event.target.matches('input,textarea,select,[contenteditable="true"]')) return;
     if (event.key === '/') { event.preventDefault(); openSearch(); return; }
